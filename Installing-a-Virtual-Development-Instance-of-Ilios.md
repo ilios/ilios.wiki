@@ -23,7 +23,7 @@ To access the database, ssh tunnel to the virtual server (`localhost:2222`), and
 
 -- `vagrant@lucid32:~$ mysql -u root`
 
--- `mysql> select ilios_db`
+-- `mysql> use ilios_db`
 
 * To destroy the instance at any time, use the command `vagrant destroy`
 
