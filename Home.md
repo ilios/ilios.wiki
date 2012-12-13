@@ -4,8 +4,12 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 [**Quick Links**](https://github.com/ilios/ilios/wiki/_pages):
 
+> [Links and Resources](https://github.com/ilios/ilios/wiki/Releases,-Links,-and-Resources)
+
 > [On Authorization](https://github.com/ilios/ilios/wiki/Authorization)
 
 > [Database General Information] (https://github.com/ilios/ilios/wiki/Database---What's-There)
 
 > [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD)
+
+> [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
