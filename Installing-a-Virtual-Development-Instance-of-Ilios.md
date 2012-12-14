@@ -14,7 +14,7 @@ A simple way of creating a development instance of the ilios application is to u
 
 7. type the command, `vagrant up`
 
-8. Approximately 90 to 130 seconds later, ilios should be installed. You can access ilios via browser by going to `localhost:8443`
+8. Approximately 90 to 130 seconds later, ilios should be installed. You can access ilios via browser by going to `https://localhost:8443`
 
 
 **Additional Information:**
