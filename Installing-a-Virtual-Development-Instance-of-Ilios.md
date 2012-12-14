@@ -19,7 +19,9 @@ A simple way of creating a development instance of the ilios application is to u
 
 **Additional Information:**
 
-To access the database, ssh tunnel to the virtual server (`localhost:2222`), and log in with the username: `vagrant` password: `vagrant`. from there you may access the mysql database using root (no password). Once in mysql, make sure to select the ilios_db:
+To access the database, ssh tunnel to the virtual server (`localhost:2222`) using a client such as PuTTY (if on Windows), or use the command `vagrant ssh` (if on Mac OS).
+
+Log in with the username: `vagrant` password: `vagrant`. from there you may access the mysql database using root (no password). Once in mysql, make sure to select the ilios_db:
 
 -- `vagrant@lucid32:~$ mysql -u root`
 
@@ -29,4 +31,6 @@ To access the database, ssh tunnel to the virtual server (`localhost:2222`), and
 
 * To re-instantiate the instance, use the command `vagrant reload` 
 
-* to completely rebuild the instance from scratch use the command `vagrant up`
+* To completely rebuild the instance from scratch use the command `vagrant up`
+
+* To restart the virtual machine and your existing dev instance after a shut down or restart, use the command `vagrant up`
