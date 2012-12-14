@@ -4,7 +4,7 @@ A simple way of creating a development instance of the ilios application is to u
 
 2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download virtualbox onto your local system where you will be installing the development instance of ilios;
 
-3. Go to the [Ilios GitHub repository](Github.com/ilios/ilios) and download the repository as a zip file; 
+3. Go to the [Ilios GitHub repository](https://Github.com/ilios/ilios) and download the repository as a zip file; 
 
 4. Unpack ilios to your local system;
 
