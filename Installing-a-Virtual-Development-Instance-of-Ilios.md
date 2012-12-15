@@ -1,27 +1,25 @@
-A simple way of creating a development instance of the ilios application is to use the tool Vagrant to create a quick virtual environment.
+A simple way of creating a development instance of the Ilios application is to use the tool Vagrant to create a quick virtual environment.
 
-1. Go to [Vagrantup.com](http://vagrantup.com) and download vagrant onto your local system where you will be installing the development instance of ilios;
+1. Go to [Vagrantup.com](http://vagrantup.com) and download Vagrant onto your local system where you will be installing the development instance of Ilios;
 
-2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download virtualbox onto your local system where you will be installing the development instance of ilios;
+2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download VirtualBox onto your local system where you will be installing the development instance of Ilios;
 
-3. Go to the [Ilios GitHub repository](https://Github.com/ilios/ilios) and download the repository as a zip file; 
+3. Download and extract the [latest distribution](http://bit.ly/U0okjm) of the Ilios codebase, or clone the code repository from [GitHub](https://github.com/ilios/ilios);
 
-4. Unpack ilios to your local system;
+4. Open a command line and navigate to the base Ilios directory (in which you will see a file called Vagrantfile);
 
-5. Open a command line and navigate to the base ilios directory (in which you will see a file called Vagrantfile);
+5. If on a networked Windows machine, verify that the value for the variable `HOMEDRIVE` is set to the drive on which Ilios has been unpacked (eg, `set HOMEDRIVE=C:`);
 
-6. If on a networked Windows machine, verify that the value for the variable `HOMEDRIVE` is set to the drive on which Ilios has been unpacked (eg, `set HOMEDRIVE=C:`);
+6. type the command, `vagrant up`
 
-7. type the command, `vagrant up`
-
-8. Approximately 90 to 130 seconds later, ilios should be installed. You can access ilios via browser by going to `https://localhost:8443`
+7. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `https://localhost:8443`
 
 
 **Additional Information:**
 
 To access the database, ssh tunnel to the virtual server (`localhost:2222`) using a client such as PuTTY (if on Windows), or use the command `vagrant ssh` (if on Mac OS).
 
-Log in with the username: `vagrant` password: `vagrant`. from there you may access the mysql database using root (no password). Once in mysql, make sure to select the ilios_db:
+Log in with the username: `vagrant` password: `vagrant`. from there you may access the mysql database using root (no password). Once in mysql, make sure to select the `ilios_db`:
 
 -- `vagrant@lucid32:~$ mysql -u root`
 
