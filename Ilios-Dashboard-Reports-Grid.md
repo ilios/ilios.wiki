@@ -1,0 +1,3 @@
+The Ilios Dashboard Reports are a work in progress. They are comprised of quick list style reports which can be generated with a simple syntactical structure and provide some basic work process value. They are not meant to act as or replace full analytical reporting.
+
+A current view of the reports available from the dashboard, and those under consideration for implementation in the future, is available [here](http://bit.ly/ISfr3I) ([http://bit.ly/ISfr3I](http://bit.ly/ISfr3I)).
