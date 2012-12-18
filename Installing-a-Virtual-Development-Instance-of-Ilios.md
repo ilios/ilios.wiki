@@ -12,7 +12,7 @@ A simple way of creating a development instance of the Ilios application is to u
 
 6. type the command, `vagrant up`
 
-7. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `https://localhost:8443`
+7. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `https://localhost:8443` and log in using the temporary default username `zero_user` and the password `Ch4nge_m3`.
 
 
 **Additional Information:**
