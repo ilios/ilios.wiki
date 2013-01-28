@@ -4,7 +4,7 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 [**Quick Links**](https://github.com/ilios/ilios/wiki/_pages):
 
-> [Links and Resources](https://github.com/ilios/ilios/wiki/Releases,-Links,-and-Resources)
+> [**Links and Resources** -- get the Ilios bundled deployment for download here!](https://github.com/ilios/ilios/wiki/Releases,-Links,-and-Resources)
 
 > [On Authorization](https://github.com/ilios/ilios/wiki/Authorization)
 
