@@ -39,7 +39,7 @@ In order to obtain a given access level,  the user must be associated with at le
 
 Access levels are set only once for a given user - during the user-login process.
 
-Ilios will load the current user's user-role associations from the `user_x_user_role` table, and the give the appropriate access levels based on the rules outlined above.
+Ilios will load the current user's user-role associations from the `user_x_user_role` table, and then give the appropriate access levels based on the rules outlined above.
 
 The identified access levels are then cached as flags `is_student`, `has_instructor_access` and `has_admin_access` in the user-session.
 
@@ -86,6 +86,6 @@ If the user authorization fails, the response from the server will indicate that
 
 ## Current Limitations
 
-Access levels are granted application-wide. There are no checks/boundaries in place that pertain to a user's school affiliations. As a consequence, it is currently possible for users with elevated privileges, such as faculty, to access and modify courses, programs etc that belong to schools that they are themselves not affiliated with.
+Access levels are granted application-wide. There are no checks/boundaries in place that pertain to a user's school affiliations. As a consequence, it is currently possible for users with elevated privileges, such as faculty, to access and modify courses, programs etc. that belong to schools that they are themselves not affiliated with.
 
 A more fine-grained access control mechanism must be implemented to enforce a more restrictive permissions model.
