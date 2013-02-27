@@ -1,4 +1,4 @@
-Welcome to the ilios wiki!
+Welcome to the Ilios wiki!
 
 As we flesh out our presence, we will be migrating a whole host of our existing notes on Ilios, its technical makeup, and supporting information to this location. Data models, coding standards, deployment help, and more will be available here.
 
@@ -14,4 +14,4 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
 
-> [Troubleshooting](https://github.com/ilios/ilios/wiki/Troubleshooting)
+> [Troubleshooting] (https://github.com/ilios/ilios/wiki/Troubleshooting)
