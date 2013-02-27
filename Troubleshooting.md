@@ -1,6 +1,8 @@
+This page is geared towards a technical audience, e.g. DevOps who are tasked with installing/maintaining instances of Ilios.  
+
 ## General Troubleshooting Instructions
 
-Some general instructions for debugging PHP and CodeIgniter-powered applications, such as Ilios.
+Let's start with some general instructions for debugging PHP and CodeIgniter-powered applications.
 
 ### Enable PHP error logging
 
@@ -37,3 +39,14 @@ The following checklist pertains to the default authentication mechanism in Ilio
 1. Does the user account that you are trying to log in with exist?
 * Make sure that there is _enabled_ user account record in the `user` table with a corresponding record in the `authentication` table. Verify that the `username` value matches the user name that you are providing in the login form.
 2. Make sure that your MySQL database is _not_ running in "strict" mode. Check the [MySQL online docs](http://dev.mysql.com/doc/refman/5.1/en/server-sql-mode.html) for how to detect and disable strict mode.
+
+## Dealing with character encoding issues
+
+If content-contributing users find themselves in situations where their textual input (such as objectives, session descriptions etc.) have been stripped of "special" (e.g. umlauted or accented) characters, or where text got "munged" otherwise, then this usually indicates a problem with converting character encodings.  
+Ilios enforces the conversion of all user input to UTF-8, but it may not be able to correctly identify the source encoding under all circumstances.
+
+To remedy the situation, it may help to provide an explicit [detection order](http://www.php.net/manual/en/mbstring.configuration.php#ini.mbstring.detect-order) in your PHP configuration.
+We recommend adding the following setting to your `php.ini` file as as starting point:
+```ini
+mbstring.detect_order = "UTF-8,ISO-8859-1"
+```
