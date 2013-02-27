@@ -30,7 +30,7 @@ $db['default']['db_debug'] = true;
 This will enable the display of database errors messages. For more details on database configuration see the [CodeIgniter User Guide.](http://ellislab.com/codeigniter/user-guide/database/configuration.html)
 
 
-### Dealing with Login Problems
+## Dealing with Login Problems
 
 The following checklist pertains to the default authentication mechanism in Ilios.
 
