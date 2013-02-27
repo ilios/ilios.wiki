@@ -1,5 +1,7 @@
 # General Troubleshooting Instructions
 
+Some general instructions for debugging PHP and CodeIgniter-powered applications, such as Ilios.
+
 ## Enable PHP error logging
 
 In your `php.ini` file, set `log_errors` to `On` and specify a log file path (make sure this is in a writeable location!) via the `error_log` option.  
