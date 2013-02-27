@@ -37,7 +37,7 @@ This will enable the display of database errors messages. For more details on da
 The following checklist pertains to the default authentication mechanism in Ilios.
 
 1. Does the user account that you are trying to log in with exist?
-* Make sure that there is _enabled_ user account record in the `user` table with a corresponding record in the `authentication` table. Verify that the `username` value matches the user name that you are providing in the login form.
+* Make sure that there is an _enabled_ user account record in the `user` table with a corresponding record in the `authentication` table. Verify that the `username` value matches the user name that you are providing in the login form.
 2. Make sure that your MySQL database is _not_ running in "strict" mode. Check the [MySQL online docs](http://dev.mysql.com/doc/refman/5.1/en/server-sql-mode.html) for how to detect and disable strict mode.
 
 ## Dealing with character encoding issues
