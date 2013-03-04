@@ -1,4 +1,4 @@
-This page is geared towards a technical audience, e.g. DevOps who are tasked with installing/maintaining instances of Ilios.  
+This page is intended for a technical audience (e.g. DevOps who are tasked with installing/maintaining instances of Ilios).  
 
 ## General Troubleshooting Instructions
 
@@ -29,7 +29,7 @@ In your database configuration file (`application/config/database.php` or `syste
 $db['default']['db_debug'] = true;
 ```
 
-This will enable the display of database errors messages. For more details on database configuration see the [CodeIgniter User Guide.](http://ellislab.com/codeigniter/user-guide/database/configuration.html)
+This will enable the display of database error messages. For more details on database configuration see the [CodeIgniter User Guide.](http://ellislab.com/codeigniter/user-guide/database/configuration.html)
 
 
 ## Dealing with Login Problems
@@ -42,11 +42,12 @@ The following checklist pertains to the default authentication mechanism in Ilio
 
 ## Dealing with character encoding issues
 
-If content-contributing users find themselves in situations where their textual input (such as objectives, session descriptions etc.) have been stripped of "special" (e.g. umlauted or accented) characters, or where text got "munged" otherwise, then this usually indicates a problem with converting character encodings.  
-Ilios enforces the conversion of all user input to UTF-8, but it may not be able to correctly identify the source encoding under all circumstances.
+If content-contributing users find themselves in situations where their textual input (such as objectives, session descriptions, etc.) have been stripped of "special" characters (i.e. non-English characters with umlauts or accents), or where text has been otherwise "munged" entirely, this usually indicates a problem with the conversion of character encodings.  
+Ilios enforces the conversion of ALL user input to UTF-8 encoding by default, but it may not be able to correctly identify the original source encoding under every circumstance, so some extra steps should be taken to limit the exceptions:
 
-To remedy the situation, it may help to provide an explicit [detection order](http://www.php.net/manual/en/mbstring.configuration.php#ini.mbstring.detect-order) in your PHP configuration.
-We recommend adding the following setting to your `php.ini` file as as starting point:
+It may prove helpful to provide an explicit [detection order](http://www.php.net/manual/en/mbstring.configuration.php#ini.mbstring.detect-order) in your PHP configuration .
+
+We also recommend adding the following setting to your `php.ini` file as a starting point:
 ```ini
 mbstring.detect_order = "UTF-8,ISO-8859-1"
 ```
