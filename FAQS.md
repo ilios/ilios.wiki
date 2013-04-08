@@ -2,7 +2,7 @@
 
 ---
 
-**_Q: Does Ilios have a size limit on Learning Materials?_**
+### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
 **_A: Yes!_**
 
@@ -35,7 +35,7 @@ REFERENCES:
 
 ----
 
-**_Q: When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?_**
+### **_Q: When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?_**
 
 **_A: Yes -- Mostly._**
 
@@ -55,7 +55,7 @@ REFERENCES:
 
 ----
 
-**_Q: Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?_**
+### **_Q: Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?_**
 
 **_A: No!_**
 
@@ -69,3 +69,7 @@ when pasted from word is captured in the database as an item containing nearly *
   2) It is very easy (considering the issue above) for a cut-and-paste from Word to contain illegal characters, or improperly encoded characters. Once these are in the system, it is challenging to work with them. A common problem will be the inability to save a course or session object to which bad data has been attached. It is also very challenging to track down and correct these types of hidden, embedded errors so that the users are not confounded over and over again.
 
 Best practice is to **_always_** enter objectives for programs, courses and sessions into Ilios as plain text--either directly or from a simple plain text editor such as notepad or textpad, and to use the built-in editing tools to provide any additional formatting needed.
+
+REFERENCES:
+
+_see_ [Troubleshooting: Dealing with Character Encoding Issues] (https://github.com/ilios/ilios/wiki/Troubleshooting#dealing-with-character-encoding-issues)
