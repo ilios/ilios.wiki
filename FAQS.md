@@ -52,3 +52,20 @@ While we have plans to create a more automated and streamlined workflow and meth
 REFERENCES:
 
 [Ilios User Guide](https://www.dropbox.com/sh/bukyhz0ji1o9kmk/qK-Zq3FJ1L), release version 2.2, p. 38.
+
+----
+
+**_Q: Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?_**
+
+**_A: No!_**
+
+Despite the ability to paste pretty much anything into the entry field for a learning objective in Ilios, it is _never_ a good idea to cut and paste from MS Word into a web application without first cleaning up the entry via a simple text editor (like textpad, or notepad). The reason for this is two-fold:
+
+  1) Word adds an immense amount of hidden code to everything you write, and when you cut and paste it into Ilios, you are also pasting all the hidden markup and xml that has been generated behind the scenes. To give you a sense of the scale, a simple 19 word objective such as 
+> "Appraise and assimilate the scientific evidence from the literature and apply it to clinical decision making for individual patients" 
+
+when pasted from word is captured in the database as an item containing nearly **18,000** characters -- only 133 of which are visible or desired. Converting your objectives to plain text first -- or even better, entering them directly into Ilios, using the text editing tools provided -- is by far a better option.
+
+  2) It is very easy (considering the issue above) for a cut-and-paste from Word to contain illegal characters, or improperly encoded characters. Once these are in the system, it is challenging to work with them. A common problem will be the inability to save a course or session object to which bad data has been attached. It is also very challenging to track down and correct these types of hidden, embedded errors so that the users are not confounded over and over again.
+
+Best practice is to **_always_** enter objectives for programs, courses and sessions into Ilios as plain text--either directly or from a simple plain text editor such as notepad or textpad, and to use the built-in editing tools to provide any additional formatting needed.
