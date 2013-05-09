@@ -27,3 +27,5 @@
 * prefixed with `mesh_`
 
 ERD available [here](https://github.com/ilios/ilios/wiki/Database-ERD)
+
+Data Dictionary (draft) available [here] (https://www.dropbox.com/s/70c1z1wddakcmpp/4.2013.DB.DataDictionary.pdf)
