@@ -73,3 +73,44 @@ Best practice is to **_always_** enter objectives for programs, courses and sess
 REFERENCES:
 
 _see_ [Troubleshooting: Dealing with Character Encoding Issues] (https://github.com/ilios/ilios/wiki/Troubleshooting#dealing-with-character-encoding-issues)
+
+----
+
+### **_Q: Is the Ilios database available in db platforms other than MySQL?_**
+ 
+**_A: No._**
+
+Ilios is strictly a MySQL data application. MSSQL, Oracle, and other platforms are not currently supported, and there is no current plan for porting to them. Because Ilios is an open source application, we do not expect to make the database available on any proprietary platforms.
+ 
+----
+
+### **_Q: Can I get a diagram of the database?_**
+ 
+**_A: Yes!_**
+
+A snapshot is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). The schematic is updated whenever major modifications are made to the data model.
+
+----
+
+### **_Q: Is there a data dictionary available?_**
+ 
+**_A: Yes!_** 
+
+It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). This is still a work in progress, and we will be updating it as frequently as we are able. Comments and additions are welcome; please post them to the forums or email them to [support@iliosproject.org](mailto:support@iliosproject.org).
+ 
+----
+
+### **_Q: Can we modify the data model for our own deployment?_**
+ 
+**_A: Of course you can._** 
+
+But if you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
+
+----
+ 
+### **_Q: Is it safe to run large reports against the live database?_**
+ 
+**_A: Safe? yes. Smart? Not so much._** 
+
+As with any active data system, we strongly encourage the use of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
+ 
