@@ -114,3 +114,22 @@ But if you do, you will need to maintain any customizations independently of off
 
 As with any active data system, we strongly encourage the use of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
  
+----
+ 
+### **_Q: What is a “cohort” in Ilios, and how are cohorts created?_**
+
+**_A:_** Cohorts are designated groups of learners who begin enter a program together, and so share the same basic matriculation date and demands regarding progress and graduation. You can think of an Ilios cohort as synonymous with a “graduating class of year _XXXX_”.
+Cohorts are created automatically each time a new year is added to a program. Program years can be added retroactively up to seven years prior to the current year, and seven years forward. 
+
+REFERENCES:
+
+[Ilios User Guide](https://www.dropbox.com/sh/bukyhz0ji1o9kmk/qK-Zq3FJ1L), release version 2.2, pp.12-13.
+
+----
+ 
+### **_Q: What is an “Academic Year” in Ilios?_**
+
+**_A:_** An academic year defines two things in ilios. First, _Academic Year_ is synonymous with “Program Year” – a given calendar year during which an academic program is active, and associated with an incoming cohort of students, who in turn will be held to the requirements, objectives, and competencies defined for that specific year. 
+
+Second, _Academic Year_ also defines the calendar time between two specific dates which correspond to a single annual cycle in the curriculum (eg, an LCME “year”). In the current version of Ilios (2.2) this value is a “baked in” configuration, with the academic year beginning July 1 and ending June 30 of the following calendar year. In future releases beginning with 2.3, we expect the academic year to be configurable by each school. As more and more curricula develop models independent of the concept of “year” (focusing more on phase and level), we will still need to track and associate these phases to a given annual cycle (or “academic year”) in order to appropriately report out to accrediting groups, as well as to identify associations with students in regard to registration, matriculation, time to graduation, etc. We will continue to refine the Ilios model to stay ahead of this progress in the community, and to provide additional tools and methods to address the ever-changing innovations being introduced to health professions curricula.
+
