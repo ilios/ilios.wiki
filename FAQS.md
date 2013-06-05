@@ -133,3 +133,18 @@ REFERENCES:
 
 Second, _Academic Year_ also defines the calendar time between two specific dates which correspond to a single annual cycle in the curriculum (eg, an LCME “year”). In the current version of Ilios (2.2) this value is a “baked in” configuration, with the academic year beginning July 1 and ending June 30 of the following calendar year. In future releases beginning with 2.3, we expect the academic year to be configurable by each school. As more and more curricula develop models independent of the concept of “year” (focusing more on phase and level), we will still need to track and associate these phases to a given annual cycle (or “academic year”) in order to appropriately report out to accrediting groups, as well as to identify associations with students in regard to registration, matriculation, time to graduation, etc. We will continue to refine the Ilios model to stay ahead of this progress in the community, and to provide additional tools and methods to address the ever-changing innovations being introduced to health professions curricula.
 
+---
+
+### **_Q: How do I change the color of a session type in the calendar?_**
+
+**_A:_** Add a custom css record.
+
+The session colors are controlled by information in two places: first, in the database table `session_type` using the attribute `session_type_css_class`, and then in the application file `application/views/css/session-types.css`. All the default color styles are set here on implementation. Should you choose to modify them, or add additional styles, the way to do so is by using the file `application/views/css/csutom.css`, which will overwrite or add any custom values to Ilios as entered. Using an example from SUNY Downstate, who wanted to provide an session type (instructional method) of Interactive Lecture with a new color style, here's how they did it:
+
+>   1. Specify the new `session_type_css_class` in the `session_type` table. 
+>      For example: For session type _Interactive Lecture_ specify a css class `interactive_lecture`
+>   2. Add the session-type-css-class to the `/application/views/css/custom.css` file: 
+
+> .dhx_cal_event_clear.interactive_lecture, .dhx_cal_event.interactive_lecture .dhx_body, .session-type-legend.interactive_lecture { background-color: #87cdfa; }
+
+And now you have a session type of Interactive Lecture with a color of blue. Remember: whenever you alter information on the UI / client layer of Ilios, you'll need to force the cache to refresh for your users. The easiest way to implement a 'cache buster' is bumping up the "ilios_revision" value at the end of your "ilios.php" file. see [https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226](https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226)
