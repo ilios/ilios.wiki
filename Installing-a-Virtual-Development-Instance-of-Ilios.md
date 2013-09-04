@@ -4,7 +4,7 @@ A simple way of creating a development instance of the Ilios application is to u
 
 2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download VirtualBox onto your local system where you will be installing the development instance of Ilios;
 
-3. Download and extract the latest version of the Ilios codebase from the master branch on [GitHub](https://github.com/ilios/ilios). Make sure you have included the directory named `puppet_manifests` and the file `Vagrantfile`;
+3. Download and extract the latest version of the Ilios codebase from the most current stable release branch on [GitHub](https://github.com/ilios/ilios). Make sure you have included the directory named `puppet_manifests` and the file `Vagrantfile`;
 
 4. Open a command line and navigate to the base Ilios directory (in which you will see the file called Vagrantfile);
 
