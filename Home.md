@@ -12,7 +12,7 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [Database General Information] (https://github.com/ilios/ilios/wiki/Database---What's-There)
 
-> [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp;  _-updated 3/2013-_
+> [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp;  _-updated 9/2013-_
 
 > [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
 
