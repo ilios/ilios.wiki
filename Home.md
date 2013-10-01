@@ -19,3 +19,5 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 > [Troubleshooting] (https://github.com/ilios/ilios/wiki/Troubleshooting)
 
 > [FAQS] (https://github.com/ilios/ilios/wiki/FAQS)
+
+> [Coding Standards for PHP] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-PHP)
