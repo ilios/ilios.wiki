@@ -21,3 +21,5 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 > [FAQS] (https://github.com/ilios/ilios/wiki/FAQS)
 
 > [Coding Standards for PHP] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-PHP)
+
+> [Coding Standards for JavaScript] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-JavaScript)
