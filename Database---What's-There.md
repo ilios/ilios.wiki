@@ -28,4 +28,4 @@
 
 ERD available [here](https://github.com/ilios/ilios/wiki/Database-ERD)
 
-Data Dictionary (draft) available [here] (https://www.dropbox.com/s/d5iyxlkavh3ae03/9.13.2013.DataDictionary.pdf)
+Data Dictionary (draft) available [here] (https://www.dropbox.com/s/cvk1fkhj9g50qa3/9.13.2013.DataDictionary.pdf)
