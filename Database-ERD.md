@@ -4,4 +4,4 @@ Current snapshot: September 2013:
 
  ![A Work In Progress: latest ERD](http://bit.ly/14nr0wl)
 
-Data Dictionary available [here](https://www.dropbox.com/s/d5iyxlkavh3ae03/9.13.2013.DataDictionary.pdf)
+Data Dictionary available [here](https://www.dropbox.com/s/cvk1fkhj9g50qa3/9.13.2013.DataDictionary.pdf)
