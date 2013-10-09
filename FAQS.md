@@ -27,7 +27,7 @@ After making adjustments to your php.ini file, make sure to restart your web ser
 
 REFERENCES:
 
-[Ilios User Guide](https://www.dropbox.com/sh/bukyhz0ji1o9kmk/qK-Zq3FJ1L), release version 2.2, pp. 27-29.
+[Ilios User Guide](https://www.dropbox.com/sh/3cfxfzdspzf10wp/KbaFS5LKkM), release version 2.2, pp. 27-29.
 
 [http://www.php.net/manual/en/ini.core.php#ini.post-max-size](http://www.php.net/manual/en/ini.core.php#ini.post-max-size)
 
@@ -51,7 +51,7 @@ While we have plans to create a more automated and streamlined workflow and meth
 
 REFERENCES:
 
-[Ilios User Guide](https://www.dropbox.com/sh/bukyhz0ji1o9kmk/qK-Zq3FJ1L), release version 2.2, p. 38.
+[Ilios User Guide](https://www.dropbox.com/sh/3cfxfzdspzf10wp/KbaFS5LKkM), release version 2.2, p. 38.
 
 ----
 
@@ -123,7 +123,7 @@ Cohorts are created automatically each time a new year is added to a program. Pr
 
 REFERENCES:
 
-[Ilios User Guide](https://www.dropbox.com/sh/bukyhz0ji1o9kmk/qK-Zq3FJ1L), release version 2.2, pp.12-13.
+[Ilios User Guide](https://www.dropbox.com/sh/3cfxfzdspzf10wp/KbaFS5LKkM), release version 2.2, pp.12-13.
 
 ----
  
