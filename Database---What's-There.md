@@ -1,4 +1,4 @@
-# The Ilios Database - What's there (v. 2.1.1)
+# The Ilios Database - What's there (v. 2.3.0)
 
 ## General Info
 
