@@ -81,7 +81,7 @@ All access level checks are explicitly wired into each API endpoint ("Controller
 
 If the user authorization fails, the response from the server will indicate that access was denied.
 
-* XHR handlers will respond with a JSON formatted array containing an error message (keyed off by @error@ )as its sole item
+* XHR handlers will respond with a JSON formatted array containing an error message (keyed off by `error` )as its sole item
 * Full-page requests will be answered by returning the "Access denied" page.
 
 ## Current Limitations
