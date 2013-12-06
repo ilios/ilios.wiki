@@ -1,7 +1,9 @@
-The Ilios data model. Please consider this a permanent draft work in progress. It will be updated regularly. A full MySQL Workbench (.mwb) is available for download [here](http://bit.ly/159joe9): http://bit.ly/159joe9
+The Ilios data model. Please consider this a permanent draft work in progress. It will be updated regularly. A full MySQL Workbench (.mwb) is available for download [here](http://bit.ly/1bmcsvO): http://bit.ly/1bmcsvO
 
-Current snapshot: September 2013:
+Current snapshot: December 2013 (version 2.3.2):
 
- ![A Work In Progress: latest ERD](http://bit.ly/14nr0wl)
+ ![A Work In Progress: latest ERD](http://bit.ly/IIfALF)
 
-Data Dictionary available [here](https://www.dropbox.com/s/cvk1fkhj9g50qa3/9.13.2013.DataDictionary.pdf)
+Available in PDF format [here](https://www.dropbox.com/s/xcezgls0d0lr898/ERD2.3.2.pdf)
+
+Data Dictionary available [here](https://www.dropbox.com/s/mp2mkhhd927tr4n/2.3.2.DataDictionary.pdf)
