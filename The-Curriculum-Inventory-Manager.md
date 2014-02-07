@@ -25,15 +25,15 @@ Once a report is created in draft form, it becomes available in the “select re
 
 The following tables have been added with version 2.3 to accommodate the CI:
 
-`aamc_method`
-`session_type_x_aamc_method`
-`aamc_pcrs`
-`competency_x_aamc_pcrs`
+`aamc_method`   
+`session_type_x_aamc_method`   
+`aamc_pcrs`   
+`competency_x_aamc_pcrs`   
 `curriculum_inventory_academic_level`  
 `curriculum_inventory_export`       
 `curriculum_inventory_institution`   
 `curriculum_inventory_report`        
-`curriculum_inventory_sequence`
+`curriculum_inventory_sequence`   
 `curriculum_inventory_sequence_block`
 
 The first four tables listed are for the mapping of your local vocabulary and competency data to the standard; default values for all these can be loaded from the script provided with the code, `/database/install/data_population/curriculum_inventory.sql`. We *strongly* recommend running this script on upgrade, and modifying the data to match your local needs once it has run.
