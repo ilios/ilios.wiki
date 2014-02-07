@@ -6,6 +6,10 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [**Links and Resources** -- get the Ilios bundled deployment for download here!](https://github.com/ilios/ilios/wiki/Releases,-Links,-and-Resources)
 
+> [FAQS] (https://github.com/ilios/ilios/wiki/FAQS)
+
+> [The Curriculum Inventory Manager](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager)
+
 > [On Authorization](https://github.com/ilios/ilios/wiki/Authorization)
 
 > [All About Using 'My Reports'] (https://github.com/ilios/ilios/wiki/Ilios-Dashboard-Reports-Grid)
@@ -14,12 +18,10 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp;  _-updated 12/2013-_
 
-> [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
-
 > [Troubleshooting] (https://github.com/ilios/ilios/wiki/Troubleshooting)
-
-> [FAQS] (https://github.com/ilios/ilios/wiki/FAQS)
 
 > [Coding Standards for PHP] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-PHP)
 
 > [Coding Standards for JavaScript] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-JavaScript)
+
+> [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
