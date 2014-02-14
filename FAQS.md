@@ -162,10 +162,9 @@ While there is no way to override this from the UI of Ilios, you can still get t
 
 ### **_Q: Can I get my Ilios Calendar to synchronize to my phone automatically?_**
 
-**_A:_ Not yet!**
+**_A:_ Yes!
 
-Mobile sync is one of the most sought after features by our student users; while we have a great desire to tackle this feature, it is a significant effort, much of which falls outside the scope of core Ilios development. We are actively pursuing funding and resourcing opportunities to be able to address this need. 
-If you are a mobile developer with experience in Google and / or Apple calendar APIs (and even better, with experience in enterprise authentication/authorization systems such as Shibboleth), and have an interest in being a contributor, please let us know. And fork the code!
+Mobile sync has been of the most sought after features by our student users; **beginning with version 2.4**, this feature will now available to all users. Please see [this ](http://bit.ly/1gFqei8) for further information.
 
 ---
 
