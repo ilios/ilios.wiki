@@ -178,3 +178,11 @@ Similarly, while Ilios allows for the use of any competency framework model of u
 REFERENCES
 
 _See_: [https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf](https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf)
+
+---
+
+### **_Q: Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?_**
+
+**_A:_ No!**
+
+Whether as part of the curriculum structure, or within learning materials, it is never a good idea to store HIPAA or FERPA protected data within Ilios. Despite the security in place on the application, the nature of how the data is distributed to students and used allows for the misuse and/or abuse of protected information, regardless of any safety features that may be put in place. _It is never a good idea to store protected information where it may be searched, downloaded, or distributed beyond the boundaries of a secure system._
