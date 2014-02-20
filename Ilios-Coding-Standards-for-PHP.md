@@ -1,6 +1,6 @@
 The aim of this page is to provide complete and consistent guidelines for formatting PHP source code and inline documentation for programmers on the Ilios project.
 
-These coding standards are in large parts derived from [Zend Framework Coding Standard for PHP](http://framework.zend.com/manual/en/coding-standard.overview.html [license](http://framework.zend.com/license).
+These coding standards are in large parts derived from [Zend Framework Coding Standard for PHP](http://framework.zend.com/manual/en/coding-standard.overview.html) [license](http://framework.zend.com/license).
 
 ## File Formatting
 
