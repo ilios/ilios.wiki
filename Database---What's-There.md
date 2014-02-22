@@ -1,10 +1,10 @@
-# The Ilios Database - What's there (v. 2.3.0)
+# The Ilios Database - What's there (v. 2.4.0)
 
 ## General Info
 
 * Collation: `utf_general_ci`
 * Database engines used: InnoDB, MyISAM
-* Number of Tables: 100
+* Number of Tables: 99
 * Number of Functions: 16
 * Number of Procedures: 13
 
@@ -28,4 +28,4 @@
 
 ERD available [here](https://github.com/ilios/ilios/wiki/Database-ERD)
 
-Data Dictionary (draft) available [here] (https://www.dropbox.com/s/cvk1fkhj9g50qa3/9.13.2013.DataDictionary.pdf)
+Data Dictionary (draft) available [here] (https://www.dropbox.com/s/vxb205db7npw6wm/2.4.0.DataDictionary.pdf)
