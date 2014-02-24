@@ -164,7 +164,7 @@ While there is no way to override this from the UI of Ilios, you can still get t
 
 **_A:_ Yes!
 
-Mobile sync has been of the most sought after features by our student users; **beginning with version 2.4**, this feature will now available to all users. Please see [this page](http://bit.ly/1gFqei8) for further information.
+Mobile sync has been one of the most sought after features by our student users; **beginning with version 2.4**, this feature will now available to all users. Please see [this page](http://bit.ly/1gFqei8) for further information.
 
 ---
 
