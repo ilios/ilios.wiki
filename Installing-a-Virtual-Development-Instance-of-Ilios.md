@@ -21,8 +21,11 @@ A simple way of creating a development instance of the Ilios application is to u
 
 **Additional Information:**
 
-To access the database:
- Use the command `vagrant ssh` (if on Mac OS). If you use cygwin in Windows, set this: `alias vagrant=vagrant.bat` so you can run something like, `vagrant up`.
+Most functionality relating to the Vagrant host is initiated using the 'vagrant' command at the command line, followed by an argument. This works on Mac OS and Linux operating systems, but if you are using Cygwin on a Windows-based pc, you should make sure to the set the 'vagrant' alias like this: 
+
+`alias vagrant=vagrant.bat` so you can run something like, `vagrant up`.
+
+To access the system via ssh, use the command `vagrant ssh` 
 
 Once you have a tunnel connection started, you may access the mysql database using vagrant (no password). Once in mysql, make sure to select the `ilios_db`:
 
