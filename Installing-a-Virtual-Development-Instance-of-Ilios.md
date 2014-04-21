@@ -1,6 +1,8 @@
 A simple way of creating a development instance of the Ilios application is to use the tool Vagrant to create a quick virtual environment.
 
-1. Go to [Vagrantup.com](http://vagrantup.com) and download Vagrant (v1.2.7) onto your local system where you will be installing the development instance of Ilios;
+1. Go to [Vagrantup.com](http://vagrantup.com) and download Vagrant (v1.5.3) onto your local system where you will be installing the development instance of Ilios;
+
+1a. For faster downloads install the vagrant cache pluging by opening a command line and typing `vagrant plugin install vagrant-cachier`
 
 2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download VirtualBox onto your local system where you will be installing the development instance of Ilios;
 
