@@ -48,8 +48,10 @@ The first four tables listed are for the mapping of your local vocabulary and co
 
 The PCRS (Physicians Competency Reference Set) is used by the AAMC Curriculum Inventory portal to aggregate the top-level competency maps of all participating institutions. In the context of Ilios, the PCRS replaces (for aggregation purposes) the local program objectives and competency subdomains with those correlated in the PCRS, via a mapping table in the database. Top level competency domains are inferred in the CI portal from PCRS using the top level PCRS categories.
 Ilios provides a default mapping of local competency information to PCRS. The data script which populates all the default data is available here:
-database/install/data_population/curriculum_inventory.sql
-It is simplest to understand if you join the information in the mapping table with the data in the competency table, so that you have not only the id values of the mapping but also the competency titles and the parent competency ids so as to give context to the data. The joined mapping looks like this in the database (providing the text of the competency subdomains mapped, along with their parent ACGME competencies noted by ID):<pre>
+
+> `database/install/data_population/curriculum_inventory.sql`
+
+It is simplest to understand if you join the information in the mapping table (`competency_x_aamc_pcrs`) with the data in the competency table (`competency`), so that you have not only the id values of the mapping but also the competency titles and the parent competency ids so as to give context to the data. The joined mapping looks like this in the database (providing the text of the competency subdomains mapped, along with their parent ACGME competencies noted by ID):<pre>
  SELECT c.parent_competency_id AS "Parent Competency", 
         c.competency_id AS  CompetencyID, 
         c.title, 
