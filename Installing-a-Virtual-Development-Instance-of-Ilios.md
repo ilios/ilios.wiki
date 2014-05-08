@@ -23,15 +23,21 @@ A simple way of creating a development instance of the Ilios application is to u
 
 **Additional Information:**
 
-Most functionality relating to the Vagrant host is initiated using the 'vagrant' command at the command line, followed by an argument. This works on Mac OS and Linux operating systems, but if you are using Cygwin on a Windows-based pc, you should make sure to the set the 'vagrant' alias like this: 
+Most functionality relating to the Vagrant host is initiated using the `vagrant` command at the command line, followed by an argument. This works on Mac OS and Linux operating systems, but if you are using Cygwin on a Windows-based pc, you should make sure to the set the `vagrant` alias like this: 
 
-`alias vagrant=vagrant.bat` so you can run something like, `vagrant up`.
+-- `alias vagrant=vagrant.bat` 
 
-To access the system via ssh, use the command `vagrant ssh` 
+so you can run something like, `vagrant up`.
 
-Once you have a tunnel connection started, you may access the mysql database using vagrant (no password). Once in mysql, make sure to select the `ilios_db`:
+To access the system via ssh, use the command `vagrant ssh` (on Mac or Linux); on Windows, ssh tunnel to the virtual server (`localhost:2222`) using a client such as PuTTY or Cygwin.
 
--- `vagrant@lucid32:~$ mysql ilios_db`
+Once you have a tunnel connection started, log in with the username: `vagrant` (you may also require the password: `vagrant`. From there you may access the mysql database using root (no password). 
+
+-- `vagrant@precise32:~$ mysql -u root`
+
+Once in mysql, make sure to select the ilios_db:
+
+-- `vagrant@lucid32:~$ use ilios_db`
 
 * To destroy the instance at any time, use the command `vagrant destroy`
 
