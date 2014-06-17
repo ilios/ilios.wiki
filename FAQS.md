@@ -17,6 +17,7 @@
 * [Can I add different Session Types for Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-add-different-session-types-for-ilios)
 * [Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-store-protected-hipaa-ferpa-phi-ephi-information-in-ilios)
 * [How often are new versions of ilios released, and where can I get updates?] (https://github.com/ilios/ilios/wiki/FAQS#q-how-often-are-new-versions-of-ilios-released-and-where-can-i-get-updates)
+
 ---
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
