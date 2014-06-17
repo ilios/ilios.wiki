@@ -203,3 +203,8 @@ _See_: [https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf](h
 **_A:_ No!**
 
 Whether as part of the curriculum structure, or within learning materials, it is never a good idea to store HIPAA or FERPA protected data within Ilios. Despite the security in place on the application, the nature of how the data is distributed to students and used allows for the misuse and/or abuse of protected information, regardless of any safety features that may be put in place. _It is never a good idea to store protected information where it may be searched, downloaded, or distributed beyond the boundaries of a secure system._
+
+
+### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
+
+**_A: Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. New minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:[ http://iliosproject.org/DadaMail/dada/mail.cgi/list/IliosRelease/]( http://iliosproject.org/DadaMail/dada/mail.cgi/list/IliosRelease/).
