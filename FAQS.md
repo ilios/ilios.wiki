@@ -1,6 +1,23 @@
 ( _this page will continue to be expanded as we collect common questions and answers, and as new items arise they will be shared via the ilios mailing lists as well_ )
 
 ---
+* [Does Ilios have a size limit on Learning Materials?](https://github.com/ilios/ilios/wiki/FAQS#q-does-ilios-have-a-size-limit-on-learning-materials)
+* [When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?](https://github.com/ilios/ilios/wiki/FAQS#q-when-you-roll-over-a-course-in-ilios-from-one-year-to-the-next-will-it-keep-all-its-associated-data-and-relationships)
+* [Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-cut-and-paste-learning-objectives-from-microsoft-word-or-similar-robust-word-processing-applications-into-ilios)
+* [Is the Ilios database available in db platforms other than MySQL?](https://github.com/ilios/ilios/wiki/FAQS#q-is-the-ilios-database-available-in-db-platforms-other-than-mysql)
+* [Can I get a diagram of the database?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-get-a-diagram-of-the-database)
+* [Is there a data dictionary available?](https://github.com/ilios/ilios/wiki/FAQS#q-is-there-a-data-dictionary-available)
+* [Can we modify the data model for our own deployment?](https://github.com/ilios/ilios/wiki/FAQS#q-can-we-modify-the-data-model-for-our-own-deployment)
+* [Is it safe to run large reports against the live database?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-safe-to-run-large-reports-against-the-live-database)
+* [What is a “cohort” in Ilios, and how are cohorts created?](https://github.com/ilios/ilios/wiki/FAQS#q-what-is-a-cohort-in-ilios-and-how-are-cohorts-created)
+* [What is an “Academic Year” in Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-what-is-an-academic-year-in-ilios)
+* [How do I change the color of a session type in the calendar?](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar)
+* [Can you retroactively create courses in Ilios for a previous year?](https://github.com/ilios/ilios/wiki/FAQS#q--can-you-retroactively-create-courses-in-ilios-for-a-previous-year)
+* [Can I get my Ilios Calendar to synchronize to my phone automatically?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-get-my-ilios-calendar-to-synchronize-to-my-phone-automatically)
+* [Can I add different Session Types for Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-add-different-session-types-for-ilios)
+* [Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-store-protected-hipaa-ferpa-phi-ephi-information-in-ilios)
+
+---
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
