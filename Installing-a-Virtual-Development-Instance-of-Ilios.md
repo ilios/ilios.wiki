@@ -6,7 +6,7 @@ A simple way of creating a development instance of the Ilios application is to u
 
 2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download VirtualBox onto your local system where you will be installing the development instance of Ilios;
 
-3. Install [Git](http://git-scm.com/downloads) for your machine.  You can check if you already have git installed by opening a command line and typing `git -version`.  It should output text similar to `git version 1.8.4`.  If you are more comfortable not using the command line you may want to try [Github for Mac](https://mac.github.com/) or [Github for Windows](https://windows.github.com/)
+3. Install [Git](http://git-scm.com/downloads) for your machine.  You can check if you already have git installed by opening a command line and typing `git --version`.  It should output text similar to `git version 1.8.4`.  If you are more comfortable not using the command line you may want to try [Github for Mac](https://mac.github.com/) or [Github for Windows](https://windows.github.com/)
 
 4. Open a command line and clone the ilios repository with: `git clone --recursive https://github.com/ilios/ilios.git`
 
