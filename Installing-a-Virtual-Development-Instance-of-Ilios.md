@@ -14,9 +14,9 @@ A simple way of creating a development instance of the Ilios application is to u
 
 5. Open a command line and navigate to the base Ilios directory (in which you will see the file called Vagrantfile);
 
-6. If on a networked Windows machine, verify that the value for the variable `HOMEDRIVE` is set to the drive on which Ilios has been unpacked (eg, `set HOMEDRIVE=C:`);
+6. If on a networked Windows machine, verify that the value for the variable `HOMEDRIVE` is set to the drive on which Ilios has been unpacked (eg, `set HOMEDRIVE=C:`).  To do this using Control Panel, select System >> Change Settings >> Advanced (Tab) >> Environment Variables (button) >> New.  Verify the value does not exist before adding it (Variable Name: 'HOMEDRIVE' Variable Value = 'C:')
 
-7. type the command, `vagrant up`
+7. From the Command Prompt, type the command, `vagrant up`
 
 8. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `https://localhost:8443` and log in using the temporary default username `zero_user` and the password `Ch4nge_m3`.
 
