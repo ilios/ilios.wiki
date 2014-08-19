@@ -4,7 +4,7 @@
 
 * Collation: `utf_general_ci`
 * Database engines used: InnoDB, MyISAM
-* Number of Tables: 99
+* Number of Tables: 100
 * Number of Functions: 16
 * Number of Procedures: 13
 
