@@ -6,4 +6,4 @@ Current snapshot: February 2014 (version 2.4.0):
 
 Available in PDF format [here](https://www.dropbox.com/s/0mzsugurb7tkidw/ERD.2.4.0.pdf)
 
-Data Dictionary available [here](https://www.dropbox.com/s/vxb205db7npw6wm/2.4.0.DataDictionary.pdf)
+Data Dictionary available [here](https://www.dropbox.com/s/sf5380aomx9icm8/2.4.6.DataDictionary.pdf)
