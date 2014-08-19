@@ -1,4 +1,4 @@
-The Ilios data model. Please consider this a permanent draft work in progress. It will be updated regularly. A full MySQL Workbench (.mwb) is available for download [here](http://bit.ly/1hJGkHS): http://bit.ly/1hJGkHS
+The Ilios data model. Please consider this a permanent draft work in progress. It will be updated regularly. A full MySQL Workbench (.mwb) is available for download [here](http://bit.ly/1pIhtuw): http://bit.ly/1pIhtuw
 
 Current snapshot: August 2014 (version 2.4.6):
 
