@@ -2,8 +2,8 @@ The Ilios data model. Please consider this a permanent draft work in progress. I
 
 Current snapshot: February 2014 (version 2.4.0):
 
- ![A Work In Progress: latest ERD](http://bit.ly/MBPk7H)
+ ![A Work In Progress: latest ERD](http://bit.ly/1pGNEu5)
 
-Available in PDF format [here](https://www.dropbox.com/s/0mzsugurb7tkidw/ERD.2.4.0.pdf)
+Available in PDF format [here](https://www.dropbox.com/s/0mzsugurb7tkidw/ERD.2.4.6.pdf)
 
 Data Dictionary available [here](https://www.dropbox.com/s/sf5380aomx9icm8/2.4.6.DataDictionary.pdf)
