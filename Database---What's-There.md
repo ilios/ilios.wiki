@@ -5,8 +5,8 @@
 * Collation: `utf_general_ci`
 * Database engines used: InnoDB, MyISAM
 * Number of Tables: 100
-* Number of Functions: 16
-* Number of Procedures: 13
+* Number of Functions: 15
+* Number of Procedures: 11
 
 ## Framework-specific/CodeIgniter (CI) database components
 
