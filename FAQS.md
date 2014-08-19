@@ -216,6 +216,6 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 ### **_Q: How do I use Ilios to upload to the AAMC Curriculum Inventory?_**
 
-**_A: Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
+**_A: Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the latest [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides) (v2.4.5 and above), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
 
 ---
