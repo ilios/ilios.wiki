@@ -44,6 +44,8 @@ The following tables have been added with version 2.3 to accommodate the CI:
 
 The first four tables listed are for the mapping of your local vocabulary and competency data to the standard; default values for all these can be loaded from the script provided with the code, `/database/install/data_population/curriculum_inventory.sql`. We *strongly* recommend running this script on upgrade, and modifying the data to match your local needs once it has run.
 
+Please note that the information for the table `curriculum_inventory_institution` is required by the report for upload to the AAMC, and is your unique identifying information for your specific institution. If you are uncertain of your institution's EIN code, your information can be found [here](https://www.aamc.org/students/download/60764/data/medicalschoolsbycode.pdf) ([https://www.aamc.org/students/download/60764/data/medicalschoolsbycode.pdf](https://www.aamc.org/students/download/60764/data/medicalschoolsbycode.pdf)) or by contacting the AAMC.
+
 ### Mapping the PCRS
 
 The PCRS (Physicians Competency Reference Set) is used by the AAMC Curriculum Inventory portal to aggregate the top-level competency maps of all participating institutions. In the context of Ilios, the PCRS replaces (for aggregation purposes) the local program objectives and competency subdomains with those correlated in the PCRS, via a mapping table in the database. Top level competency domains are inferred in the CI portal from PCRS using the top level PCRS categories.
