@@ -186,4 +186,13 @@ Run the following query (or something similar) to identify the parent competenci
 1. Compare the mapped values in this query to the PCRS values you mapped in your spreadsheet, making note of the competency_id value listed for each;
 1. Update any variances in the competency_x_aamc_pcrs table to match the results of your actual mapping.
 
+### Mapping Instructional and Assessment Methods
+
+The instructional and assessment methods used locally by your institution must be mapped to the AAMC-required vocabulary to upload to the national portal. The default mappings are loaded into Ilios in the `/database/install/data_population/curriculum_inventory.sql` script. The AAMC methods are loaded from this script as well. The AAMC codes and methods are maintained in the table `aamc_method`; the crosswalk mapping data is maintained in the table `session_type_x_aamc_method`.
+
+To take full advantage of these tables, you should also make sure to completely populate your `session_type` table to fully identify both instructional and assessment methods, and to flag assessment methods as either formative or summative.
+
+In the `session_type` table, each entry includes attributes for `assessment` and `assessment_option_id`.
+In the `assessment` field, a `0` identifies the entry as an instructional (ie, NOT an assessment) method. A `1` identifies it as an assessment. The `assessment_option_id` field can have one of three values: `NULL`, which identifies the entry as an instructional (ie, NOT an assessment) method; `1` to mark the assessment method as Summative, and `2` to mark the assessment method as Formative. For assessment methods which can be either formative or summative, we recommend making two different entries, and noting the difference in the title.
+
 For more information on the data tables, please refer to the [data dictionary](https://www.dropbox.com/s/mp2mkhhd927tr4n/2.3.2.DataDictionary.pdf)
