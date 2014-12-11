@@ -10,7 +10,7 @@ Omit closing PHP tags (`?>`).
 
 ### Indentation
 
-Fours spaces, no tabs.
+Four spaces, no tabs.
 
 ### Line Length
 
