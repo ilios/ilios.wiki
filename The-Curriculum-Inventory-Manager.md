@@ -112,21 +112,24 @@ In order to map your local competencies to the PCRS, the following steps are tak
 1. Validate that the competencies listed in Ilios match those desired by your institution;
 1. Build your program which will be reported if you have not done so already; make sure to include all program years to be reported, and all program objectives for the reported program year(s).
 1. Be certain to link all program objectives to a parent competency.
-Run the following query (or something similar) to identify the parent competencies of your program objectives:<pre>
+Run the following query (or something similar) to identify the parent competencies of your program objectives:
 
- SELECT o.objective_id AS "Obj.ID", 
+```sql
+SELECT o.objective_id AS "Obj.ID", 
         CONCAT(left(o.title,40),'...') AS "Program Objective",  
         o.competency_id AS "Comp.ID",  
         c.title AS "competency", 
         pcrs.pcrs_id AS "pcrs" 
- FROM  objective o  
- JOIN competency c ON o.competency_id = c.competency_id  
- JOIN competency_x_aamc_pcrs pcrs ON c.competency_id = pcrs.competency_id
- WHERE objective_id IN
+FROM  objective o  
+JOIN competency c ON o.competency_id = c.competency_id  
+JOIN competency_x_aamc_pcrs pcrs ON c.competency_id = pcrs.competency_id
+WHERE objective_id IN
       (SELECT objective_id FROM program_year_x_objective
        WHERE program_year_id = [the program_year_id of your most current program year for the program being reported]) 
- ORDER BY o.objective_id, c.competency_id
-</pre><pre>
+ORDER BY o.objective_id, c.competency_id
+```
+
+<pre>
 +--------+-----------------------------------------------+---------+------------------------------------------------------------------+----------------------+
 | Obj.ID | Program Objective                   | Comp.ID| competency                                         | pcrs              |
 +--------+-----------------------------------------------+---------+------------------------------------------------------------------+----------------------+
