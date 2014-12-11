@@ -188,7 +188,7 @@ ORDER BY o.objective_id, c.competency_id
 | 72164 | Use a systems approach to identify healt... | 50 | Systems Improvement | aamc-pcrs-comp-c0605 |
 
 1. Compare the mapped values in this query to the PCRS values you mapped in your spreadsheet, making note of the competency_id value listed for each;
-1. Update any variances in the competency_x_aamc_pcrs table to match the results of your actual mapping.
+1. Update any variances in the `competency_x_aamc_pcrs` table to match the results of your actual mapping.
 
 ### Mapping Instructional and Assessment Methods
 
