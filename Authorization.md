@@ -56,7 +56,7 @@ $this->session->set_userdata($sessionData);
 
 Consecutive access checks are build exclusively around checking these session attributes - there are no further trips to the database to retrieve this info again.
 
-```
+```php
 public function saveCourse ()
 {
         $rhett = array();
@@ -73,7 +73,7 @@ public function saveCourse ()
             $this->_printAuthorizationFailedXhrResponse($lang);
             return;
         }
-...
+// ...
 }
 ```
 
