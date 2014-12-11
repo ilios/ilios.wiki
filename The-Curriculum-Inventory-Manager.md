@@ -64,46 +64,44 @@ FROM competency c
 JOIN competency_x_aamc_pcrs cxp ON c.competency_id = cxp.competency_id
 ORDER BY c.parent_competency_id, c.competency_id
 ```
-<pre>
-+-------------------+--------------+------------------------------------------------------------------+----------------------+
-| Parent Competency | CompetencyID | title                                                            | pcrs_id              |
-+-------------------+--------------+------------------------------------------------------------------+----------------------+
-|                 1 |            7 | History Taking                                                   | aamc-pcrs-comp-c0101 |
-|                 1 |            8 | Physical Exam                                                    | aamc-pcrs-comp-c0102 |
-|                 1 |            9 | Oral Case Presentation                                           | aamc-pcrs-comp-c0106 |
-|                 1 |           10 | Medical Notes                                                    | aamc-pcrs-comp-c0405 |
-|                 1 |           11 | Procedures and Skills                                            | aamc-pcrs-comp-c0101 |
-|                 1 |           12 | Patient Management                                               | aamc-pcrs-comp-c0103 |
-|                 1 |           12 | Patient Management                                               | aamc-pcrs-comp-c0109 |
-|                 1 |           12 | Patient Management                                               | aamc-pcrs-comp-c0108 |
-|                 2 |           13 | Problem-Solving and Diagnosis                                    | aamc-pcrs-comp-c0203 |
-|                 2 |           14 | Knowledge for Practice                                           | aamc-pcrs-comp-c0201 |
-|                 2 |           14 | Knowledge for Practice                                           | aamc-pcrs-comp-c0310 |
-|                 2 |           51 | Treatment                                                        | aamc-pcrs-comp-c0203 |
-|                 2 |           52 | Inquiry and Discovery                                            | aamc-pcrs-comp-c0206 |
-|                 3 |           15 | Information Management                                           | aamc-pcrs-comp-c0309 |
-|                 3 |           15 | Information Management                                           | aamc-pcrs-comp-c0305 |
-|                 3 |           16 | Evidence-Based Medicine                                          | aamc-pcrs-comp-c0306 |
-|                 3 |           16 | Evidence-Based Medicine                                          | aamc-pcrs-comp-c0204 |
-|                 3 |           16 | Evidence-Based Medicine                                          | aamc-pcrs-comp-c0202 |
-|                 3 |           17 | Reflection and Self-Improvement                                  | aamc-pcrs-comp-c0307 |
-|                 3 |           17 | Reflection and Self-Improvement                                  | aamc-pcrs-comp-c0301 |
-|                 4 |           18 | Doctor-Patient Relationship                                      | aamc-pcrs-comp-c0107 |
-|                 4 |           19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0401 |
-|                 4 |           19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0107 |
-|                 4 |           19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0406 |
-|                 4 |           20 | Communication with the Medical Team                              | aamc-pcrs-comp-c0405 |
-|                 4 |           20 | Communication with the Medical Team                              | aamc-pcrs-comp-c0402 |
-|                 5 |           21 | Professional Relationships                                       | aamc-pcrs-comp-c0505 |
-|                 5 |           21 | Professional Relationships                                       | aamc-pcrs-comp-c0501 |
-|                 5 |           22 | Boundaries and Priorities                                        | aamc-pcrs-comp-c0502 |
-|                 5 |           23 | Work Habits, Appearance, and Etiquette                           | aamc-pcrs-comp-c0504 |
-|                 5 |           24 | Ethical Principles                                               | aamc-pcrs-comp-c0506 |
-|                 5 |           25 | Institutional, Regulatory, and Professional Society Standards    | aamc-pcrs-comp-c0506 |
-|                 6 |           26 | Healthcare Delivery Systems                                      | aamc-pcrs-comp-c0603 |
-|                 6 |           26 | Healthcare Delivery Systems                                      | aamc-pcrs-comp-c0403 |
-|                 6 |           50 | Systems Improvement                                              | aamc-pcrs-comp-c0605 |
-+-------------------+--------------+------------------------------------------------------------------+----------------------+</pre>
+| Parent Competency | CompetencyID | title | pcrs_id |
+| ------------------| ------------ | ----- | ------- | 
+| 1 | 7 | History Taking | aamc-pcrs-comp-c0101 |
+| 1 | 8 | Physical Exam | aamc-pcrs-comp-c0102 |
+| 1 | 9 | Oral Case Presentation | aamc-pcrs-comp-c0106 |
+| 1 | 10 | Medical Notes | aamc-pcrs-comp-c0405 |
+| 1 | 11 | Procedures and Skills | aamc-pcrs-comp-c0101 |
+| 1 | 12 | Patient Management | aamc-pcrs-comp-c0103 |
+| 1 | 12 | Patient Management | aamc-pcrs-comp-c0109 |
+| 1 | 12 | Patient Management | aamc-pcrs-comp-c0108 |
+| 2 | 13 | Problem-Solving and Diagnosis | aamc-pcrs-comp-c0203 |
+| 2 | 14 | Knowledge for Practice | aamc-pcrs-comp-c0201 |
+| 2 | 14 | Knowledge for Practice | aamc-pcrs-comp-c0310 |
+| 2 | 51 | Treatment | aamc-pcrs-comp-c0203 |
+| 2 | 52 | Inquiry and Discovery | aamc-pcrs-comp-c0206 |
+| 3 | 15 | Information Management | aamc-pcrs-comp-c0309 |
+| 3 | 15 | Information Management | aamc-pcrs-comp-c0305 |
+| 3 | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0306 |
+| 3 | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0204 |
+| 3 | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0202 |
+| 3 | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0307 |
+| 3 | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0301 |
+| 4 | 18 | Doctor-Patient Relationship | aamc-pcrs-comp-c0107 |
+| 4 | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0401 |
+| 4 | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0107 |
+| 4 | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0406 |
+| 4 | 20 | Communication with the Medical Team | aamc-pcrs-comp-c0405 |
+| 4 | 20 | Communication with the Medical Team | aamc-pcrs-comp-c0402 |
+| 5 | 21 | Professional Relationships | aamc-pcrs-comp-c0505 |
+| 5 | 21 | Professional Relationships | aamc-pcrs-comp-c0501 |
+| 5 | 22 | Boundaries and Priorities | aamc-pcrs-comp-c0502 |
+| 5 | 23 | Work Habits, Appearance, and Etiquette | aamc-pcrs-comp-c0504 |
+| 5 | 24 | Ethical Principles | aamc-pcrs-comp-c0506 |
+| 5 | 25 | Institutional, Regulatory, and Professional Society Standards | aamc-pcrs-comp-c0506 |
+| 6 | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0603 |
+| 6 | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0403 |
+| 6 | 50 | Systems Improvement | aamc-pcrs-comp-c0605 |
+
 
 Here you can see each competency and its links to the various PCRS values which map to it. The default values are based on the mappings determined by the UCSF School of Medicine. While we encourage you to review this data for reference, we strongly encourage every institution to review and map their own model of program objectives, competencies and PCRS, as the context of where mappings are made and for what reason is highly individualized by institution, and idiosyncratic by nature of the PCRS.
 While we are hoping to have tools embedded in the UI to assist with PCRS mapping by next year, currently the mapping is done on the backend, via the `competency_x_aamc_pcrs` table. This data table links the PCRS values with the associated competencies --- but it does so thru a linking to the program objectives, since the individual PCRS values are more congruent with programmatic objective level content than with Competency Subdomain definitions. If your institution finds that your subdomain definitions map clearly and directly to the PCRS values, then it simplifies your work, BUT: the following processes and steps should still be taken to validate your mapping.
