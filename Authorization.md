@@ -43,7 +43,7 @@ Ilios will load the current user's user-role associations from the `user_x_user_
 
 The identified access levels are then cached as flags `is_student`, `has_instructor_access` and `has_admin_access` in the user-session.
 
-<pre><code class="php">
+```php
 $sessionData = array(
     'is_learner' => $this->user->userIsLearner($user->user_id),
     'has_instructor_access' => $this->user->userHasInstructorAccess($user->user_id),
@@ -52,11 +52,11 @@ $sessionData = array(
 );
 
 $this->session->set_userdata($sessionData);
-</code></pre>
+```
 
 Consecutive access checks are build exclusively around checking these session attributes - there are no further trips to the database to retrieve this info again.
 
-<pre><code class="php">
+```
 public function saveCourse ()
 {
         $rhett = array();
@@ -75,7 +75,7 @@ public function saveCourse ()
         }
 ...
 }
-</code></pre>
+```
 
 All access level checks are explicitly wired into each API endpoint ("Controller Action"). 
 
