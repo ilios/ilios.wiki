@@ -53,15 +53,18 @@ Ilios provides a default mapping of local competency information to PCRS. The da
 
 > `database/install/data_population/curriculum_inventory.sql`
 
-It is simplest to understand if you join the information in the mapping table (`competency_x_aamc_pcrs`) with the data in the competency table (`competency`), so that you have not only the id values of the mapping but also the competency titles and the parent competency ids so as to give context to the data. The joined mapping looks like this in the database (providing the text of the competency subdomains mapped, along with their parent ACGME competencies noted by ID):<pre>
- SELECT c.parent_competency_id AS "Parent Competency", 
-        c.competency_id AS  CompetencyID, 
-        c.title, 
-        cxp.pcrs_id
- FROM competency c 
- JOIN competency_x_aamc_pcrs cxp ON c.competency_id = cxp.competency_id
- ORDER BY c.parent_competency_id, c.competency_id
+It is simplest to understand if you join the information in the mapping table (`competency_x_aamc_pcrs`) with the data in the competency table (`competency`), so that you have not only the id values of the mapping but also the competency titles and the parent competency ids so as to give context to the data. The joined mapping looks like this in the database (providing the text of the competency subdomains mapped, along with their parent ACGME competencies noted by ID):
 
+```sql
+SELECT c.parent_competency_id AS "Parent Competency", 
+c.competency_id AS  CompetencyID, 
+c.title, 
+cxp.pcrs_id
+FROM competency c 
+JOIN competency_x_aamc_pcrs cxp ON c.competency_id = cxp.competency_id
+ORDER BY c.parent_competency_id, c.competency_id
+```
+<pre>
 +-------------------+--------------+------------------------------------------------------------------+----------------------+
 | Parent Competency | CompetencyID | title                                                            | pcrs_id              |
 +-------------------+--------------+------------------------------------------------------------------+----------------------+
@@ -116,19 +119,18 @@ Run the following query (or something similar) to identify the parent competenci
 
 ```sql
 SELECT o.objective_id AS "Obj.ID", 
-        CONCAT(left(o.title,40),'...') AS "Program Objective",  
-        o.competency_id AS "Comp.ID",  
-        c.title AS "competency", 
-        pcrs.pcrs_id AS "pcrs" 
+CONCAT(LEFT(o.title,40),'...') AS "Program Objective",  
+o.competency_id AS "Comp.ID",  
+c.title AS "competency", 
+pcrs.pcrs_id AS "pcrs" 
 FROM  objective o  
 JOIN competency c ON o.competency_id = c.competency_id  
 JOIN competency_x_aamc_pcrs pcrs ON c.competency_id = pcrs.competency_id
-WHERE objective_id IN
-      (SELECT objective_id FROM program_year_x_objective
-       WHERE program_year_id = [the program_year_id of your most current program year for the program being reported]) 
+WHERE objective_id IN (
+  SELECT objective_id FROM program_year_x_objective
+  WHERE program_year_id = [the program_year_id of your most current program year for the program being reported]) 
 ORDER BY o.objective_id, c.competency_id
 ```
-
 <pre>
 +--------+-----------------------------------------------+---------+------------------------------------------------------------------+----------------------+
 | Obj.ID | Program Objective                   | Comp.ID| competency                                         | pcrs              |
