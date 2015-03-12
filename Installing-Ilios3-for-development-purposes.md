@@ -23,6 +23,7 @@ composer install
 ### Set up the database
 
 ```bash
+#These steps should be completed on development VM from within the /vagrant folder
 # get the ilios 2 demo database
 wget https://ilios-demo.ucsf.edu/latest_db/ilios_demosite_db.sql.gz
 # create a mysql database
