@@ -27,6 +27,8 @@ composer install
 wget https://ilios-demo.ucsf.edu/latest_db/ilios_demosite_db.sql.gz
 # create a mysql database
 mysql -e "CREATE DATABASE ilios"
+# add user and password to the database
+mysql -e "GRANT ALL ON ilios.* TO ilios_user@localhost IDENTIFIED BY 'ilios_pass';"
 # import the demo database
 gunzip < ilios_demosite_db.sql.gz | mysql ilios
 # run the upgrade script
