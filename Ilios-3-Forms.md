@@ -4,6 +4,19 @@ In order to accommodate forms without using html tables, but still ensure the pr
 
 A form can have any number of fields, but is limited to having one 1 to 3 form fields per row.  In order to enforce proper alignment, each form 'label' is contained in its own respective 'column-span' and is paired with it's form 'data' counter part, which also resides in its own respective column-span.  Any given set of label/data 'column-span' pairs is contained in it is own 'Form Column' div container.   Each 'form colum' is defined by a CSS class name representing the width the of the column in a percentage-column format as follows (eg, 'class="form-column-{numeric width-percentage without %}-[column-ordinal]"'):
 
+##All forms
+For the grid alignment to work properly on any form, there must be a class of 'form-container' added to the container that will be holding the form, typically a '<section>' tag. 
+
+```html
+<section class='newsession _form-container_'>
+  <div class="newsession-title">{{t 'sessions.new'}}</div>
+  <div class="detail-content">
+    <label class="form-column form-column-100">
+      <div class="form-label">{{t 'general.title'}}:</div> 
+      <div class="form-data form-data-text form-input-row">{{input value=session.title placeholder=placeholder}}</div>
+    </label>...
+```
+
 
 ## 3-column Form Rows
 3-column rows should be used for rows the have small data (checkboxes and small text like dates or small numbers)
