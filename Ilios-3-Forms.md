@@ -10,11 +10,7 @@ For the grid alignment to work properly on any form, there must be a class of 'f
 ```html
 <section class='newsession form-container'>
   <div class="newsession-title">{{t 'sessions.new'}}</div>
-  <div class="detail-content">
-    <label class="form-column form-column-100">
-      <div class="form-label">{{t 'general.title'}}:</div> 
-      <div class="form-data form-data-text form-input-row">{{input value=session.title placeholder=placeholder}}</div>
-    </label>...
+  <div class="detail-content"> ...
 ```
 
 
