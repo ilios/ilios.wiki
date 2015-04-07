@@ -105,3 +105,7 @@ This checkbox is styled as an 'no/yes' white/green toggle switch and requires an
 </label>
 ```
 
+##Full Example:
+
+The following image
+
