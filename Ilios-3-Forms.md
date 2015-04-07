@@ -109,7 +109,7 @@ This checkbox is styled as an 'no/yes' white/green toggle switch and requires an
 
 The following image displays an example 'Add New Session' form with all varieties of row layout (1, 2, and 3-column) which uses all varieties of input: text, select, checkbox, submit.
 
-![Ilios 3 Form Example](https://www.dropbox.com/s/5617fg7ujj092q2/ilios3_form_styling_issue_257.png)
+![Ilios 3 Form Example](https://www.dropbox.com/s/5617fg7ujj092q2/ilios3_form_styling_issue_257.png?dl=1)
 
 The code that created this form is here:
 
