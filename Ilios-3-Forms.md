@@ -86,7 +86,8 @@ For alignment in the 'middle' of a one column form, do the same steps as above, 
 
 In order to be able to properly size form elements within the 1, 2, or 3-column layout, it is sometimes helpful to explicitly set the data field's input type with a clarifying classname within its corresponding 'form-data' div.  For example, checkboxes in Ilios 3 are typically styled as a 'toggle switch' and a 'form-data' div that will contain a toggle-switch styled checkbox input field should have the additional 'form-data-checkbox' class or you may see some stretching of the checkbox (see below)
 ###Checkbox Example:
-This checkbox is styled as an 'no/yes' white/green toggle switch and requires an explicit width; otherwise it will inherit the width of the whole column and render incorrectly.  Adding the 'form-data-checkbox' class to the 'form-data' div should take care of this:
+This checkbox is styled as an 'no/yes' white/green toggle switch and requires an explicit width; otherwise it will inherit the width of the whole column and render incorrectly.  Adding the 'form-data-checkbox' class to the 'form-data' div, along with the other classes required by the particular toggle-type ('switch yes-no switch-green'), should take care of this:
+
 ```html
 <label class="form-column form-column-50-1">
    <div class="form-label">{{t field.label}}:</div>
