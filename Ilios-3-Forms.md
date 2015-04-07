@@ -15,17 +15,17 @@ For form rows that will contain 3 form items (3 field/label pairs), use a 33%-ba
 <!-- for a 3 column row, the first/leftmost column -->
 <label class="form-column form-column-33-1">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 <!-- the middle/second column of a 3 column row -->
 <label class="form-column form-column-33-2">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 <!-- and, finally, the last/third column of a 3 column row -->
 <label class="form-column form-column-33-3">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 ```
 
@@ -39,12 +39,12 @@ For form rows that will contain 2 form items (2 field/label pairs), use a 50%-ba
 <!-- for a 2 column row, the first/leftmost column -->
 <label class="form-column form-column-50-1">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 <!-- the final/second column of a 2 column row -->
 <label class="form-column form-column-50-2">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 ```
 
@@ -56,30 +56,41 @@ For form rows that will only contain one form item (1 field/label pair):
 <!-- the class of the container should be 'form-column-100' for '100% wide'; there is only one column, so it is column order is implied and the column-order delimiter is not necessary in the class name --> 
 <label class="form-column form-column-100">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
+   <div class="form-data">{{input for data}}</div>
 </label>
 ```
 
-##Form Data types
-In order to be able to properly size form elements within the 1, 2, or 3-column layout, it is import to denote the data fields input type with a class name in its corresponding 'form-data' div.  For example, a form-data div that will contain a 'checkbox' input field should have the additional 'form-data-checkbox' class; a form-data field that has will contain a text input field should have a corresponding 'form-data-text' class in its respective form-data div container:
+##Special Form Elements
+There are a few special form elements which require some additional handling than those above.  They are listed here:
 
-###Checkbox Example
+###Submit Buttons
+The form submission buttons (cancel/submit) are automatically right-aligned and only need to be placed in the correctly-sized container in for proper placement.
+
+For far-right alignment, place the buttons in a 100% wide container with the additional 'form-submit-data' data class:
+
+```html
+<label class="form-column-100 form-data-submit">
+  <button class='cancel' {{action 'cancel'}}>{{t 'general.cancel'}}</button>
+  <button class='done' {{action 'save'}}>{{t 'general.done'}}</button>
+</label>
+```
+
+For alignment in the 'middle' of a one column form, do the same steps as above, but place the buttons in the left-side 50% wide container:
+
+```html
+<label class="form-column-50-1 form-data-submit">
+  <button class='cancel' {{action 'cancel'}}>{{t 'general.cancel'}}</button>
+  <button class='done' {{action 'save'}}>{{t 'general.done'}}</button>
+</label>
+```
+
+In order to be able to properly size form elements within the 1, 2, or 3-column layout, it is sometimes helpful to explicitly set the data field's input type with a clarifying classname within its corresponding 'form-data' div.  For example, checkboxes in Ilios 3 are typically styled as a 'toggle switch' and a 'form-data' div that will contain a toggle-switch styled checkbox input field should have the additional 'form-data-checkbox' class or you may see some stretching of the checkbox (see below)
+###Checkbox Example:
+This checkbox is styled as an 'no/yes' white/green toggle switch and requires an explicit width; otherwise it will inherit the width of the whole column and render incorrectly.  Adding the 'form-data-checkbox' class to the 'form-data' div should take care of this:
 ```html
 <label class="form-column form-column-50-1">
    <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-checkbox">{{input for data}}</div>
+   <div class="form-data form-data-checkbox switch yes-no switch-green">{{input for data}}</div>
 </label>
 ```
 
-###Text field example
-```html
-<label class="form-column form-column-100">
-   <div class="form-label">{{t field.label}}:</div>
-   <div class="form-data form-data-text">{{input for data}}</div>
-</label>
-```
-
-###The available form input classes are as follows:
-* form-data-text (for input type='text' or or a textarea)
-* form-data-checkbox (for input type='checkbox')
-* form-data-select (for select/dropdown fields)
