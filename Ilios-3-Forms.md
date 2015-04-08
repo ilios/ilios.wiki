@@ -1,6 +1,6 @@
 #Form structuring in Ilios 3
 
-In order to accommodate forms without using html tables, but still ensure the proper alignment of labels and fields, Ilios 3 forms are created using Bourbon Neat column spans, and the spans are set up in containing divs based on how many form fields will reside in each row.
+In order to accommodate forms without using html tables, but still ensure the proper alignment of labels and fields, Ilios 3 forms are created using [Bourbon Neat](http://neat.bourbon.io/) column spans, and the spans are set up in containing divs based on how many form fields will reside in each row.
 
 A form can have any number of fields, but is limited to having one 1 to 3 form fields per row.  In order to enforce proper alignment, each form 'label' is contained in its own respective 'column-span' and is paired with its form 'data' counter part, which also resides in its own respective column-span.  Any given set of label/data 'column-span' pairs is contained in its own 'Form Column' div container.   Each 'form column' is defined by a CSS class name representing the width the of the column in a percentage-column format as follows (eg, 'class="form-column-{numeric width-percentage without %}-[column-ordinal]"'):
 
