@@ -20,7 +20,22 @@ cd ilios
 composer install
 ```
 
+### Install vagrant
+A simple way of creating a development instance of the Ilios application is to use the tool Vagrant to create a quick virtual environment.
+
+1. Go to [Vagrantup.com](http://vagrantup.com) and download and install Vagrant (v1.5.3) onto your local system where you will be installing the development instance of Ilios;
+
+2. Go to [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download and install VirtualBox onto your local system where you will be installing the development instance of Ilios;
+
+3. Install [Git](http://git-scm.com/downloads) for your machine.  You can check if you already have git installed by opening a command line and typing `git --version`.  It should output text similar to `git version 1.8.4`.  If you are more comfortable not using the command line you may want to try [Github for Mac](https://mac.github.com/) or [Github for Windows](https://windows.github.com/)
+
+4. From the Command Prompt, type the command, `vagrant up`
+
+5. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `http://10.10.10.10/`.
+
 ### Set up the database
+
+```vagrant ssh```
 
 ```bash
 #These steps should be completed on development VM from within the /vagrant folder
