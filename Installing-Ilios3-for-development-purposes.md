@@ -31,7 +31,7 @@ A simple way of creating a development instance of the Ilios application is to u
 
 4. From the Command Prompt, type the command, `vagrant up`
 
-5. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `http://ilios3.dev/`.
+5. Approximately 90 to 130 seconds later, Ilios should be installed. You can access Ilios via browser by going to `http://10.10.10.10/`.
 
 ### Set up the database
 
