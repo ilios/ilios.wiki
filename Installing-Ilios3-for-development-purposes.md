@@ -39,6 +39,7 @@ A simple way of creating a development instance of the Ilios application is to u
 
 ```bash
 #These steps should be completed on development VM from within the /vagrant folder
+cd /vagrant
 # get the ilios 2 demo database
 wget https://ilios-demo.ucsf.edu/latest_db/ilios_demosite_db.sql.gz
 # create a mysql database
@@ -48,7 +49,7 @@ mysql -e "GRANT ALL ON ilios.* TO ilios_user@localhost IDENTIFIED BY 'ilios_pass
 # import the demo database
 gunzip < ilios_demosite_db.sql.gz | mysql ilios
 # run the upgrade script
-mysql ilios < /vagrant/app/Resources/updateSchemaFromIlios2toIlios3.sql
+mysql ilios < app/Resources/updateSchemaFromIlios2toIlios3.sql
 # flag the first doctrine migration as executed
 bin/console doctrine:migration:version 20150805000000 --add
 # run all other pending migrations
