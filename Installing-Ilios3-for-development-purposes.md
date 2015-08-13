@@ -48,7 +48,7 @@ mysql -e "GRANT ALL ON ilios.* TO ilios_user@localhost IDENTIFIED BY 'ilios_pass
 # import the demo database
 gunzip < ilios_demosite_db.sql.gz | mysql ilios
 # run the upgrade script
-mysql ilios < /vagrant/app/Resources/migrations/fromIlios2.sql
+mysql ilios < /vagrant/app/Resources/updateSchemaFromIlios2toIlios3.sql
 # cleanup
 rm ilios_demosite_db.sql.gz
 ```
