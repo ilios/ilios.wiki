@@ -50,9 +50,7 @@ mysql -e "GRANT ALL ON ilios.* TO ilios_user@localhost IDENTIFIED BY 'ilios_pass
 gunzip < ilios_demosite_db.sql.gz | mysql ilios
 # run the upgrade script
 mysql ilios < app/Resources/updateSchemaFromIlios2toIlios3.sql
-# flag the first doctrine migration as executed
-bin/console doctrine:migration:version 20150805000000 --add
-# run all other pending migrations
+# run pending migrations
 bin/console doctrine:migrations:migrate
 # cleanup
 rm ilios_demosite_db.sql.gz
