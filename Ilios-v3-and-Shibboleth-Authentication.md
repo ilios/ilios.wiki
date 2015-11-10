@@ -4,5 +4,5 @@ Ilios makes a few assumptions regarding the Shibboleth implementation that need 
 2. Logging out of Ilios will land the user at the `/Shibboleth.sso/Logout` path  on the SP. Customize the applicable page template in your Shibboleth implementation, e.g. to point back at your Ilios instance or to match our organization's look and feel. 
 
 
-## Resources
+### Resources
 - [Shibboleth Guide to Logout](https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLogoutInitiator)
