@@ -1,8 +1,8 @@
 ### ABOUT THE ILIOS DATABASE
 
-### [VERSION 3.0](https://github.com/ilios/ilios/wiki/Database---What's-There#the-ilios-database-version-3-0-0)
+### [VERSION 3.0](https://github.com/ilios/ilios/wiki/Database---What's%27-There#the-ilios-database---version-3-0-0)
 
-### [VERSION 2.4](https://github.com/ilios/ilios/wiki/Database---What's-There#the-ilios-database-version-2-4-0)
+### [VERSION 2.4](https://github.com/ilios/ilios/wiki/Database---What's%27-There#the-ilios-database---version-2-4-0)
 
 
 ***
