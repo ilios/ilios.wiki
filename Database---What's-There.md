@@ -12,9 +12,9 @@
 
 ## General Info
 
-Beginning with Ilios 3.0.0, the database has become secondary in terms of external connectivity to our API. If you draw from Ilios to do reporting (like we all do), we ***strongly*** encourage you to pull your data from the API rather than from direct calls to the database. The database moving forward will be seeing frequent enhancements and modifications which could be challenging for ODBC / direct SQL connectivity and data integrity. For further details on the API, please refer to the livedocs [here](https://ilios3-demo.ucsf.edu/api/doc){:target="_blank"}, or contact us at [support@iliosproject.org](mailto:support@iliosproject.org).
+Beginning with Ilios 3.0.0, the database has become secondary in terms of external connectivity to our API. If you draw from Ilios to do reporting (like we all do), we ***strongly*** encourage you to pull your data from the API rather than from direct calls to the database. The database moving forward will be seeing frequent enhancements and modifications which could be challenging for ODBC / direct SQL connectivity and data integrity. For further details on the API, please refer to the livedocs [here](https://ilios3-demo.ucsf.edu/api/doc) (https://ilios3-demo.ucsf.edu/api/doc), or contact us at [support@iliosproject.org](mailto:support@iliosproject.org).
 
-The data dictionary, including deprecations and modifications to the schema, is available here. While we will be keeping this document as fresh as we are able, as noted above we encourage you to move toward drawing data directly -- more robustly, more stably, and with better performance --- from the Ilios API.
+The data dictionary, including deprecations and modifications to the schema, is available [here](https://www.dropbox.com/s/4ovlb4z390bj9g0/12.18.2015_3.0.DataDictionary.xlsx?dl=0). While we will be keeping this document as fresh as we are able, as noted above we encourage you to move toward drawing data directly -- more robustly, more stably, and with better performance --- from the Ilios API.
 
 The Ilios 3 database no longer contains any discrete stored procedures, functions or triggers. All tables are now keyed and constraints have been fully implemented. Table structures, naming conventions and models remain effectively unchanged.
 
