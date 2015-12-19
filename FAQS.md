@@ -23,9 +23,9 @@
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
-**_A: Yes!_**
+**_A: in 2.4? Yes! in 3.0? Not Really!_**
 
-Ilios enforces a hard file-upload-size-limit for learning materials of 105MB.
+Ilios 2.4 enforces a hard file-upload-size-limit for learning materials of 105MB. In Ilios 3, the size limit will be controlled by your server PHP settings noted below. We still recommend **not** uploading files of a size greater than ~50MB.
 
 For lectures and other similar media, where the likely method of delivery is streaming/viewing from the server, rather than downloading, they should be stored elsewhere, and the link to it should be the resource saved in Ilios.
 
@@ -89,6 +89,8 @@ when pasted from word is captured in the database as an item containing nearly *
 
 Best practice is to **_always_** enter objectives for programs, courses and sessions into Ilios as plain text--either directly or from a simple plain text editor such as notepad or textpad, and to use the built-in editing tools to provide any additional formatting needed.
 
+**_BUT_**...With Ilios 3, we have provided for this with a new editor which will clean any illegal or hidden characters from a cut&paste entry. We also have provided a tool which can be run on installation which will apply the same cleaning action to existing objectives and description entries in your database.
+
 REFERENCES:
 
 _see_ [Troubleshooting: Dealing with Character Encoding Issues] (https://github.com/ilios/ilios/wiki/Troubleshooting#dealing-with-character-encoding-issues)
@@ -107,7 +109,7 @@ Ilios is strictly a MySQL data application. MSSQL, Oracle, and other platforms a
  
 **_A: Yes!_**
 
-A snapshot is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). The schematic is updated whenever major modifications are made to the data model.
+A snapshot is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). The schematic is updated whenever major modifications are made to the data model. However, please note that with the release of version 3.0, the schema will be getting frequent (~monthly) modifications to allow rapid development and deployment of new features and enhancements. We urge all users to begin migrating their affiliated systems from database connections to using the Ilios API.
 
 ----
 
@@ -123,7 +125,7 @@ It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-The
  
 **_A: Of course you can._** 
 
-But if you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
+**But** -- if you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
 
 ----
  
@@ -131,7 +133,9 @@ But if you do, you will need to maintain any customizations independently of off
  
 **_A: Safe? yes. Smart? Not so much._** 
 
-As with any active data system, we strongly encourage the use of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
+As with any active data system, we strongly encourage the use with Ilios 2.4 of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
+
+With Ilios 3.0, as noted elsewhere, we discourage direct reporting from the database, and strongly encourage all users to leverage the API for their reporting needs.
  
 ----
  
@@ -158,7 +162,7 @@ Second, _Academic Year_ also defines the calendar time between two specific date
 
 **_A:_** Add a custom css record.
 
-The session colors are controlled by information in two places: first, in the database table `session_type` using the attribute `session_type_css_class`, and then in the application file `application/views/css/session-types.css`. All the default color styles are set here on implementation. Should you choose to modify them, or add additional styles, the way to do so is by using the file `application/views/css/csutom.css`, which will overwrite or add any custom values to Ilios as entered. Using an example from SUNY Downstate, who wanted to provide an session type (instructional method) of Interactive Lecture with a new color style, here's how they did it:
+In Ilios 2.4, the session colors are controlled by information in two places: first, in the database table `session_type` using the attribute `session_type_css_class`, and then in the application file `application/views/css/session-types.css`. All the default color styles are set here on implementation. Should you choose to modify them, or add additional styles, the way to do so is by using the file `application/views/css/csutom.css`, which will overwrite or add any custom values to Ilios as entered. Using an example from SUNY Downstate, who wanted to provide an session type (instructional method) of Interactive Lecture with a new color style, here's how they did it:
 
 >   1. Specify the new `session_type_css_class` in the `session_type` table. 
 >      For example: For session type _Interactive Lecture_ specify a css class `interactive_lecture`
@@ -168,6 +172,8 @@ The session colors are controlled by information in two places: first, in the da
 
 And now you have a session type of Interactive Lecture with a color of blue. Remember: whenever you alter information on the UI / client layer of Ilios, you'll need to force the cache to refresh for your users. The easiest way to implement a 'cache buster' is bumping up the "ilios_revision" value at the end of your "ilios.php" file. see [https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226](https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226)
 
+In Ilios 3.0. color is managed in the calendar CSS.
+
 ---
 
 ### **_Q:  Can you retroactively create courses in Ilios for a previous year?_**
@@ -175,7 +181,9 @@ And now you have a session type of Interactive Lecture with a color of blue. Rem
 **_A:_ No.**
 
 Ilios by design does not allow the retroactive creation of new curriculum via the UI. If you think about it, you'll see why this could be a very problematic issue in terms of audit and accountability. The only time that it really is valid to be doing this is in an initial implementation, in order to input material as a baseline. You may create courses for the current academic year and future academic years, but not for previous academic years.
-While there is no way to override this from the UI of Ilios, you can still get this information in with a little coordination during implementation.  Courses may be created and assigned into the current academic year, during initial data load for an implementation, and once created (but not yet populated), a database update can be run to shift them to the desired year. You must have already created the corresponding program years for these courses (program years can be created retroactively), and once you have reconciled this information, your Ilios instance will have a history of prior-year courses, which can be edited to meet your needs. This should not be attempted after implementation, as it will negatively impact the ability to accurately report out for accreditation and related auditable matters.
+While there is no way to override this from the UI of Ilios, in 2.4 you can still get this information in with a little coordination during implementation.  Courses may be created and assigned into the current academic year, during initial data load for an implementation, and once created (but not yet populated), a database update can be run to shift them to the desired year. You must have already created the corresponding program years for these courses (program years can be created retroactively), and once you have reconciled this information, your Ilios instance will have a history of prior-year courses, which can be edited to meet your needs. In Ilios 3.0 you may post a retroacctive course via the API.
+
+This should not be a regular action after implementation, as it will negatively impact the ability to accurately report out for accreditation and related auditable matters.
  
 ---
 
@@ -183,7 +191,7 @@ While there is no way to override this from the UI of Ilios, you can still get t
 
 **_A:_ Yes!
 
-Mobile sync has been one of the most sought after features by our student users; **beginning with version 2.4**, this feature will now available to all users. Please see [this page](http://bit.ly/1gFqei8) for further information.
+Mobile sync has been one of the most sought after features by our student users; **beginning with version 2.4**, this feature is available to all users using the rss/sync icon above the calendar display.
 
 ---
 
@@ -191,8 +199,10 @@ Mobile sync has been one of the most sought after features by our student users;
 
 **_A:_ Yes!**
 
-Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). If you ARE participating in the AAMC curriculum inventory project, be aware that the default recommended instructional and assessment methods listed are the only values that will be accepted into the national upload at this time. Any non-standard entries will require a mapping to cross-reference them to those standards. So you can still add any other session types you wish into Ilios; but if you want them to be included in your curriculum inventory export, you will need to map them to one of the existing values already in the system.
-Similarly, while Ilios allows for the use of any competency framework model of up to two tiers of hierarchy, for purposes of the AAMC curriculum inventory your local competency framework must map to the values provided in the AAMC MECRS aggregate data. Ilios provides a table for managing and maintaining this mapping.
+Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). 
+
+If you ARE participating in the AAMC curriculum inventory project, be aware that the default recommended instructional and assessment methods listed are the only values that will be accepted into the national upload at this time. Any non-standard entries will require a mapping to cross-reference them to those standards. So you can still add any other session types you wish into Ilios; but if you want them to be included in your curriculum inventory export, you will need to map them to one of the existing values already in the system.
+Similarly, while Ilios allows for the use of any competency framework model of up to two tiers of hierarchy, for purposes of the AAMC curriculum inventory your local competency framework must map to the values provided in the AAMC aggregate data. Ilios provides a table for managing and maintaining this mapping.
 
 REFERENCES
 
@@ -210,7 +220,7 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 ### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
 
-**_A: Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. New minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:[ http://iliosproject.org/DadaMail/dada/mail.cgi/list/IliosRelease/]( http://iliosproject.org/DadaMail/dada/mail.cgi/list/IliosRelease/).
+**_A: Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. New minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:[https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
 
 ---
 
