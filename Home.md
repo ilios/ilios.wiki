@@ -16,7 +16,7 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [Database General Information] (https://github.com/ilios/ilios/wiki/Database---What's-There)
 
-> [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp;  _- updated 8/2014 -_
+> [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp; 
 
 > [Troubleshooting] (https://github.com/ilios/ilios/wiki/Troubleshooting)
 
