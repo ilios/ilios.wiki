@@ -6,7 +6,7 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [**Links and Resources** -- get the Ilios bundled deployment for download here!](https://github.com/ilios/ilios/wiki/Releases,-Links,-and-Resources)
 
-> [FAQS] (https://github.com/ilios/ilios/wiki/FAQS)
+> [FAQS - updated for 3.0] (https://github.com/ilios/ilios/wiki/FAQS)
 
 > [The Curriculum Inventory Manager](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager)
 
