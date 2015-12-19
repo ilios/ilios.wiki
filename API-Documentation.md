@@ -1,4 +1,6 @@
-##### The Ilios API livedocs are available for review [here](https://ilios3-demo.ucsf.edu/api/doc):[https://ilios3-demo.ucsf.edu/api/doc](https://ilios3-demo.ucsf.edu/api/doc)
+##### The Ilios API livedocs are available for review [here](https://ilios3-demo.ucsf.edu/api/doc):
+
+> [https://ilios3-demo.ucsf.edu/api/doc](https://ilios3-demo.ucsf.edu/api/doc)
 
 * The Ilios API is a versioned JSON API. 
 
