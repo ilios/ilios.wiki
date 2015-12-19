@@ -62,4 +62,4 @@ Please see the [3.0.0 Data Dictionary](https://www.dropbox.com/s/g09y1r4ssk12igo
 
 ERD available [here](https://github.com/ilios/ilios/wiki/Database-ERD)
 
-Data Dictionary (draft) available [here] (https://www.dropbox.com/sh/236qrua2jfn6mfe/AAAgPYLUaBEYOBKmAftvAxToa?dl=0)
+Final 2.4.X Data Dictionary available [here] (https://www.dropbox.com/s/ade7p3r6wwykmq8/2.4.7.DataDictionary.pdf?dl=0)
