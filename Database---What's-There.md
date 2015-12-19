@@ -1,4 +1,30 @@
-# The Ilios Database - What's there (v. 2.4.0)
+### ABOUT THE ILIOS DATABASE
+
+### [VERSION 3.0](https://github.com/ilios/ilios/wiki/Database---What's-There?the-ilios-database-version-3-0-0)
+
+### [VERSION 2.4](https://github.com/ilios/ilios/wiki/Database---What's-There?the-ilios-database-version-2-4-0)
+
+
+***
+
+
+# The Ilios Database - Version 3.0.0
+
+## General Info
+
+Beginning with ILios 3.0.0, the database has become secondary in terms of external connectivity to our API. If you draw from Ilios to do reporting (like we all do), we ***strongly*** encourage you to pull your data from the API rather than from direct calls to the database. The database moving forward will be seeing frequent enhancements and modifications which could be challenging for ODBC / direct SQL connectivity and data integrity. For further details on the API, please refer to the livedocs here, or contact us at support@iliosproject.org.
+
+The data dictionary, including deprecations and modifications to the schema, is available here. While we will be keeping this document as fresh as we are able, as noted above we encourage you to move toward drawing data directly -- more robustly, more stably, and with better performance --- from the Ilios API.
+
+The Ilios 3 database no longer contains any discrete stored procedures, functions or triggers. All tables are now keyed and constraints have been fully implemented. Table structures, naming conventions and models remain effectively unchanged.
+
+
+
+***
+
+
+
+# The Ilios Database - Version 2.4.0
 
 ## General Info
 
