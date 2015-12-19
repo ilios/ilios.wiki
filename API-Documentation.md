@@ -8,4 +8,4 @@
 
 #### current version:
 > * Ilios API v.1
-> * Release Date 14 December, 2015
+> * Release Date: **14 December, 2015**
