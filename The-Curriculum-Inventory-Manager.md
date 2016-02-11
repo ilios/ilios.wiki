@@ -1,3 +1,5 @@
+*__(N.B.: The instructions below are for Ilios 2. Information on any changes and/or additions to the CI system for Ilios 3, including mapping of instructional resources, should be available in late April 2016)__*
+
 ### Basics
 
 The Curriculum Inventory Manager is a new tool available with Ilios release version 2.3. It is designed to allow Ilios users to craft standards-compliant xml output reports for the AAMC’s new Curriculum Inventory, as well as to provide a platform for modeling new frameworks for the curricula held in Ilios.
