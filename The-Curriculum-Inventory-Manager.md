@@ -201,4 +201,4 @@ To take full advantage of these tables, you should also make sure to completely 
 In the `session_type` table, each entry includes attributes for `assessment` and `assessment_option_id`.
 In the `assessment` field, a `0` identifies the entry as an instructional (ie, NOT an assessment) method. A `1` identifies it as an assessment. The `assessment_option_id` field can have one of three values: `NULL`, which identifies the entry as an instructional (ie, NOT an assessment) method; `1` to mark the assessment method as Summative, and `2` to mark the assessment method as Formative. For assessment methods which can be either formative or summative, we recommend making two different entries, and noting the difference in the title.
 
-For more information on the data tables, please refer to the [data dictionary](https://www.dropbox.com/s/mp2mkhhd927tr4n/2.3.2.DataDictionary.pdf).
+For more information on the data tables, please refer to the [data dictionary](https://www.dropbox.com/sh/236qrua2jfn6mfe/AAAgPYLUaBEYOBKmAftvAxToa?dl=0).
