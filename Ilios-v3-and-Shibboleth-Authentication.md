@@ -1,8 +1,9 @@
-Ilios makes a few assumptions regarding the Shibboleth implementation that need to be met in order for it to work right. 
+Ilios makes a few assumptions regarding the for Shibboleth implementation that need to be met in order for it to work out of the box. As of version 3.13, these defaults can be overridden via config options in your installation's `parameters.yml` file.
 
-1. The IdP _must_ assert `eppn` as an attribute in authenticated user sessions. No other user attributes are processed by Ilios.
-2. Logging out of Ilios will land the user at the `/Shibboleth.sso/Logout` path  on the SP. Customize the applicable page template in your Shibboleth implementation, e.g. to point back at your Ilios instance or to match your organization's look and feel. 
+1. Ilios expects the IdP to asserts `eppn` as an the user-identifying attribute in authenticated user sessions. This attribute can be changed by overriding the `shibboleth_authentication_user_id_attribute` configuration parameter.
 
+2. By default, Ilios will assume your SP's log-in page to be located at `/Shibboleth.sso/Login`. Logging out of Ilios will land the user at the `/Shibboleth.sso/Logout` path  on the SP.  
+Both path's can be overridden via the `shibboleth_authentication_login_path` and `shibboleth_authentication_logout_path` parameters.
 
 ### Resources
 - [Shibboleth Guide to Logout](https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPLogoutInitiator)
