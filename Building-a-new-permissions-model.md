@@ -5,6 +5,9 @@ Todo: Fill out a set of user personas and the permissions they would need
 ### Alysa
 Alysa is a student in Medicine Class of 2020 she has been asked to lead a discussion group for the Ethics 101 course and needs the ability to ....
 
+- manage a single offering for a single session of Ethics 101: control group assignments, instructor assignments, and time. 
+- View Only: session details, course details.
+
 ### Chris
 Chris is the lead administrator in the School of medicine he needs to be able to change anything across the school.
 
