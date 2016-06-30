@@ -29,17 +29,86 @@ Chris is the lead administrator in the School of medicine he needs to be able to
 ### Meghan 
 Meghan works for Chris, she needs to be able to do most of the things Chris can do with limits.
 
+- add/mod/disable users
+- update users from sync
+- assign students from sync to cohort
+- add/mod learner groups
+- add/mod instructor groups
+- add/mod courses and add/mod/delete all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
+- assign permissions and roles to users
+
 ### Dan
 Dan supports administrators in every school he needs to have broad powers across schools.
+
+- add/mod/delete programs
+- add/mod/delete program years
+- add/mod/delete competency lists
+- add/mod/delete vocabularies
+- add/mod/disable users
+- update users from sync
+- assign students from sync to cohort
+- add/mod/delete learner groups
+- add/mod/delete instructor groups
+- add/mod/delete courses and all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
+- assign permissions and roles to users
 
 ### Xavier
 Xavier builds the links between curriculum inventory and AAMC and must be able to control link tables in ilios
 
+- add/mod/delete programs
+- add/mod/delete program years
+- add/mod/delete competency lists
+- add/mod/delete vocabularies
+- add/mod/disable users
+- update users from sync
+- assign students from sync to cohort
+- add/mod/delete learner groups
+- add/mod/delete instructor groups
+- add/mod/delete courses and all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
+- assign permissions and roles to users
+- update mapping tables
+
 ### Miro
 Miro manages the Ilios installation and needs to be able to play around and test stuff
 
+- add/mod/delete programs
+- add/mod/delete program years
+- add/mod/delete competency lists
+- add/mod/delete vocabularies
+- add/mod/disable users
+- update users from sync
+- assign students from sync to cohort
+- add/mod/delete learner groups
+- add/mod/delete instructor groups
+- add/mod/delete courses and all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
+- assign permissions and roles to users
+
 ### Sally
 Sally is the Dean and reports CI information to AAMC
+
+- add/mod/delete programs
+- add/mod/delete program years
+- add/mod/delete competency lists
+- add/mod/delete vocabularies
+- update users from sync
+- assign students from sync to cohort
+- add/mod/delete instructor groups
+- add/mod courses and all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
 
 
 # Roles derived from
