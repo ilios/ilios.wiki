@@ -1,0 +1,36 @@
+Permissions:
+- On an offering that already exists
+  - Delete it
+  - Assign Learner Groups
+  - Change Date and Time
+  - Change Location
+  - Assign Instructors
+
+- On a session that already exists
+  - Create an offering
+  - Change title
+  - Change type
+  - Change overview attributes (equiptment attire, suplimmental)
+  - Change to ILM
+  - Edit Description
+  - Change Duration
+  - Change Due By date
+  - Publish
+  - Unpublish
+  - Schedule
+  - Assign ILM Learners
+  - Assign ILM Instructors
+  - Add Objectives
+  - Edit Objective
+  - Delete Objective
+  - Add Remove Objective Parent Objective
+  - Add Remove Objective MeSH Term
+  - Add Term
+  - Remove Term
+  - Add Mesh
+  - Remove Mesh
+  - Link Learning Material
+  - Add new Learning Material
+  - Edit LM metadata
+  - Remove LM Link
+  
