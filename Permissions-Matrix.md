@@ -33,4 +33,30 @@ Permissions:
   - Add new Learning Material
   - Edit LM metadata
   - Remove LM Link
-  
+  - Add / Remove Administrators
+ 
+- On a course which already exists
+  - Create Session
+  - Edit Title
+  - Edit overview attributes (id, type, etc)
+  - Add / Remove Directors
+  - Rollover
+  - Publish
+  - UnPublish
+  - Schedule
+  - Add / Remove Administrators
+  - Add Objectives
+  - Edit Objective
+  - Delete Objective
+  - Add Remove Objective Parent Objective
+  - Add Remove Objective MeSH Term
+  - Add Term
+  - Remove Term
+  - Add Mesh
+  - Remove Mesh
+  - Link Learning Material
+  - Add new Learning Material
+  - Edit LM metadata
+  - Remove LM Link
+  - Add Cohort
+  - Remove Cohort
