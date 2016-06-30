@@ -1,6 +1,12 @@
-#Personas
-Todo: Fill out a set of user personas and the permissions they would need
+# New Permissions for Ilios
+Ilios is long overdue for a new permissions system and the time has arrived.  We're seeking input and ideas for our new access control system.
 
+## Overview
+When this work is complete permissions in Ilios will be granted based on the users relationships.  For an example if an instructor is teaching an offering they will be considered an instructor on the session and course that offering is connected to.  We hope this will simplify permissions significantly since you will not need to grant special access, just connecting a user to an offering, course, or session will give them permissions.
+
+In order to account for the varied needs of each campus using Ilios the actions a user can take based on their relationships will be completely customizable.  This will allow for one school to grant instructors on a course full editing permissions and another school to restrict instructors to a read only view.
+
+## Personas
 
 ### Alysa
 Alysa is a student in Medicine Class of 2020 she has been asked to lead a discussion group for the Ethics 101 course and needs the ability to ....
