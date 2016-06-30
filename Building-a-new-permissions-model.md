@@ -2,25 +2,25 @@
 Todo: Fill out a set of user personas and the permissions they would need
 
 
-## Alysa
+### Alysa
 Alysa is a student in Medicine Class of 2020 she has been asked to lead a discussion group for the Ethics 101 course and needs the ability to ....
 
-## Chris
+### Chris
 Chris is the lead administrator in the School of medicine he needs to be able to change anything across the school.
 
-# Meghan 
+### Meghan 
 Meghan works for Chris, she needs to be able to do most of the things Chris can do with limits.
 
-# Dan
+### Dan
 Dan supports administrators in every school he needs to have broad powers across schools.
 
-# Xavier
+### Xavier
 Xavier builds the links between curriculum inventory and AAMC and must be able to control link tables in ilios
 
-# Miro
+### Miro
 Miro manages the Ilios installation and needs to be able to play around and test stuff
 
-# Sally
+### Sally
 Sally is the Dean and reports CI information to AAMC
 
 
