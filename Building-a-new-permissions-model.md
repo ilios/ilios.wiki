@@ -10,6 +10,21 @@ Alysa is a student in Medicine Class of 2020 she has been asked to lead a discus
 
 ### Chris
 Chris is the lead administrator in the School of medicine he needs to be able to change anything across the school.
+- add/mod/delete programs
+- add/mod/delete program years
+- add/mod/delete competency lists
+- add/mod/delete vocabularies
+- add/mod/disable users
+- update users from sync
+- assign students from sync to cohort
+- add/mod/delete learner groups
+- add/mod/delete instructor groups
+- add/mod/delete courses and all associated course details (session, offering, etc)
+- publish all publishable Ilios items (course, session, program, program year)
+- unpublish all unpublishable Ilios items (course, session, program, program year)
+- schedule all schedule-able Ilios items (course, session, program, program year)
+- assign permissions and roles to users
+
 
 ### Meghan 
 Meghan works for Chris, she needs to be able to do most of the things Chris can do with limits.
