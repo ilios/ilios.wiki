@@ -16,7 +16,7 @@ Beginning with Ilios 3.0.0, the database has become secondary in terms of extern
 
 ## The Data Dictionary
 
-The latest data dictionary, including deprecations and modifications to the schema, is available [here](https://www.dropbox.com/s/tirb484pwlac461/3.4.0.DataDictionary.pdf?dl=0). While we will be keeping this document as fresh as we are able, as noted above we encourage you to move toward drawing data directly -- more robustly, more stably, and with better performance --- from the Ilios API.
+The latest data dictionary, including deprecations and modifications to the schema, is available [here](https://www.dropbox.com/s/x05qxq4ecxjahb7/Ilios_Data_Dictionary.pdf?dl=0). While we will be keeping this document as fresh as we are able, as noted above we encourage you to move toward drawing data directly -- more robustly, more stably, and with better performance --- from the Ilios API.
 
 ## Some Basic Changes
 
@@ -24,7 +24,7 @@ The Ilios 3 database no longer contains any discrete stored procedures, function
 
 Logical deletion for curriculum entities is no longer supported in the schema. Delete actions are now captured properly in the internal audit tables.
 
-Please see the [3.4.0 Data Dictionary](https://www.dropbox.com/s/tirb484pwlac461/3.4.0.DataDictionary.pdf?dl=0) for further details.
+Please see the [current Data Dictionary](https://www.dropbox.com/s/x05qxq4ecxjahb7/Ilios_Data_Dictionary.pdf?dl=0) for further details.
 
 
 
