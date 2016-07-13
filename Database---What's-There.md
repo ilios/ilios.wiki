@@ -24,7 +24,7 @@ The Ilios 3 database no longer contains any discrete stored procedures, function
 
 Logical deletion for curriculum entities is no longer supported in the schema. Delete actions are now captured properly in the internal audit tables.
 
-Please see the [current Data Dictionary](https://www.dropbox.com/s/x05qxq4ecxjahb7/Ilios_Data_Dictionary.pdf?dl=0) for further details.
+Please see the current [Data Dictionary](https://www.dropbox.com/s/x05qxq4ecxjahb7/Ilios_Data_Dictionary.pdf?dl=0) for further details.
 
 
 
