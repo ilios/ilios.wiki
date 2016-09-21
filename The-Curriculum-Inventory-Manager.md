@@ -1,4 +1,4 @@
-*__(N.B.: The instructions below are for Ilios 2. Information on any changes and/or additions to the CI system for Ilios 3, including mapping of instructional resources, should be available in late April 2016)__*
+*__(N.B.: The instructions below are for Ilios 2. While the setup is essentially the same in Ilios 3, we do now allow for some minor variations in the competency map that were less feasible in Ilios 2. For more information, please contact us at [support@iliosproject.org](mailto:support@iliosproject.org))__*
 
 ### Basics
 
