@@ -132,14 +132,14 @@ Roles will be derived from a users relationships.  The places a user is connecte
 
 - Program
   - Director
-  - Administrator
+  - ~~Administrator~~
 
 - Course
   - Director
   - Administrator
 
 - Session
-  - Director
+  - ~~Director~~
   - Instructors (from offering instructors)
 
 [Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix-(proposed))
