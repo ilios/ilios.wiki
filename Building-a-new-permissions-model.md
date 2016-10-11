@@ -158,6 +158,31 @@ Roles will be derived from a users relationships.  The places a user is connecte
 |unpublish all publishable Ilios items (course, session, program, program year)|X||||||||
 |schedule all schedule-able Ilios items (course, session, program, program year)|X||||||||
 |assign permissions and roles to users|X||||||||
+||X||||||||
 |update mapping tables|X||||||||
+|Course: Create Session|X||||||||
+|Course: Edit Title|X||||||||
+|Course: Edit Overview Attributes (id, type, etc)|X||||||||
+|Course: Add/Remove Directors|X||||||||
+|Course: Rollover|X||||||||
+|Course: Publish|X||||||||
+|Course: UnPublish|X||||||||
+|Course: Schedule|X||||||||
+|Course: Add/Remove Admins|X||||||||
+|Course: Add Objective|X||||||||
+|Course: Edit Objective|X||||||||
+|Course: Delete Objective|X||||||||
+|Course: Add/Remove Objective Parent Objective|X||||||||
+|Course: Add/Remove Objective MeSH Term|X||||||||
+|Course: Add Term|X||||||||
+|Course: Remove Term|X||||||||
+|Course: Add Mesh|X||||||||
+|Course: Remove Mesh|X||||||||
+|Course: Link Learning Material|X||||||||
+|Course: Add new Learning Material|X||||||||
+|Course: Edit LM Link|X||||||||
+|Course: Add Cohort|X||||||||
+|Course: Remove Cohort|X||||||||
+
 
 [Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix-(proposed))
