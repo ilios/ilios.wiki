@@ -142,4 +142,22 @@ Roles will be derived from a users relationships.  The places a user is connecte
   - ~~Director~~
   - Instructors (from offering instructors)
 
+||root|school director|school admin|program director|course director|course admin|session admin|session instructor|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|add/mod/delete programs|X||||||||
+|add/mod/delete program years|X||||||||
+|add/mod/delete competency lists|X||||||||
+|add/mod/delete vocabularies|X||||||||
+|add/mod/disable users|X||||||||
+|update users from sync|X||||||||
+|assign students from sync to cohort|X||||||||
+|add/mod/delete user groups|X||||||||
+|add/mod/delete instructor groups|X||||||||
+|add/mod/delete courses and all associated course details|X||||||||
+|publish all publishable Ilios items (course, session, program, program year)|X||||||||
+|unpublish all publishable Ilios items (course, session, program, program year)|X||||||||
+|schedule all schedule-able Ilios items (course, session, program, program year)|X||||||||
+|assign permissions and roles to users|X||||||||
+|update mapping tables|X||||||||
+
 [Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix-(proposed))
