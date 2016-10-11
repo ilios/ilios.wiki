@@ -142,4 +142,4 @@ Roles will be derived from a users relationships.  The places a user is connecte
   - Director
   - Instructors (from offering instructors)
 
-[Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix)
+[Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix-(proposed))
