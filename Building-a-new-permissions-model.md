@@ -122,9 +122,9 @@ Roles will be derived from a users relationships.  The places a user is connecte
 
 - ILIOS
   - Root
-  - Super User
-  - Director
-  - Administrator
+  - ~~Super User~~ (not necessary to break down these into different levels, root is the only global role)
+  - ~~Director~~
+  - ~~Administrator~~
 
 - School
   - Director
