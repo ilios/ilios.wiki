@@ -144,45 +144,66 @@ Roles will be derived from a users relationships.  The places a user is connecte
 
 ||root|school director|school admin|program director|course director|course admin|session admin|session instructor|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|add/mod/delete programs|X||||||||
-|add/mod/delete program years|X||||||||
-|add/mod/delete competency lists|X||||||||
-|add/mod/delete vocabularies|X||||||||
-|add/mod/disable users|X||||||||
-|update users from sync|X||||||||
-|assign students from sync to cohort|X||||||||
-|add/mod/delete user groups|X||||||||
-|add/mod/delete instructor groups|X||||||||
-|add/mod/delete courses and all associated course details|X||||||||
-|publish all publishable Ilios items (course, session, program, program year)|X||||||||
-|unpublish all publishable Ilios items (course, session, program, program year)|X||||||||
-|schedule all schedule-able Ilios items (course, session, program, program year)|X||||||||
-|assign permissions and roles to users|X||||||||
-||X||||||||
-|update mapping tables|X||||||||
-|<b>Course:</b> Create Session|X||||||||
-|<b>Course:</b> Edit Title|X||||||||
-|<b>Course:</b> Edit Overview Attributes (id, type, etc)|X||||||||
-|<b>Course:</b> Add/Remove Directors|X||||||||
-|<b>Course:</b> Rollover|X||||||||
-|<b>Course:</b> Publish|X||||||||
-|<b>Course:</b> UnPublish|X||||||||
-|<b>Course:</b> Schedule|X||||||||
-|<b>Course:</b> Add/Remove Admins|X||||||||
-|<b>Course:</b> Add Objective|X||||||||
-|<b>Course:</b> Edit Objective|X||||||||
-|<b>Course:</b> Delete Objective|X||||||||
-|<b>Course:</b> Add/Remove Objective Parent Objective|X||||||||
-|<b>Course:</b> Add/Remove Objective MeSH Term|X||||||||
-|<b>Course:</b> Add Term|X||||||||
-|<b>Course:</b> Remove Term|X||||||||
-|<b>Course:</b> Add Mesh|X||||||||
-|<b>Course:</b> Remove Mesh|X||||||||
-|<b>Course:</b> Link Learning Material|X||||||||
-|<b>Course:</b> Add new Learning Material|X||||||||
-|<b>Course:</b> Edit LM Link|X||||||||
-|<b>Course:</b> Add Cohort|X||||||||
-|<b>Course:</b> Remove Cohort|X||||||||
+|**School:** add/mod/delete schools|X||||||||
+||||||||||
+|**Program:** add/mod/delete programs|X||||||||
+|**Program:** add/mod/delete program years|X||||||||
+|**Program:** add/mod/delete competency lists|X||||||||
+|**Program:** add/mod/delete vocabularies|X||||||||
+|**Program:** add/mod/disable users|X||||||||
+|**Program:** update users from sync|X||||||||
+|**Program:** assign students from sync to cohort|X||||||||
+|**Program:** add/mod/delete user groups|X||||||||
+|**Program:** add/mod/delete instructor groups|X||||||||
+|**Program:** add/mod/delete courses and all associated course details|X||||||||
+|**Program:** publish all publishable Ilios items (course, session, program, program year)|X||||||||
+|**Program:** unpublish all publishable Ilios items (course, session, program, program year)|X||||||||
+|**Program:** schedule all schedule-able Ilios items (course, session, program, program year)|X||||||||
+|**Program:** assign permissions and roles to users|X||||||||
+|**Program:** update mapping tables|X||||||||
+||||||||||
+|**Course:** Create Session|X||||||||
+|**Course:** Edit Title|X||||||||
+|**Course:** Edit Overview Attributes (id, type, etc)|X||||||||
+|**Course:** Add/Remove Directors|X||||||||
+|**Course:** Rollover|X||||||||
+|**Course:** Publish|X||||||||
+|**Course:** UnPublish|X||||||||
+|**Course:** Schedule|X||||||||
+|**Course:** Add/Remove Admins|X||||||||
+|**Course:** Add Objective|X||||||||
+|**Course:** Edit Objective|X||||||||
+|**Course:** Delete Objective|X||||||||
+|**Course:** Add/Remove Objective Parent Objective|X||||||||
+|**Course:** Add/Remove Objective MeSH Term|X||||||||
+|**Course:** Add Term|X||||||||
+|**Course:** Remove Term|X||||||||
+|**Course:** Add Mesh|X||||||||
+|**Course:** Remove Mesh|X||||||||
+|**Course:** Link Learning Material|X||||||||
+|**Course:** Add new Learning Material|X||||||||
+|**Course:** Edit LM Link|X||||||||
+|**Course:** Add Cohort|X||||||||
+|**Course:** Remove Cohort|X||||||||
+||||||||||
+|**Session:** Create Offering|X||||||||
+|**Session:** Edit Title|X||||||||
+|**Session:** Edit Overview Attributes (id, type, etc)|X||||||||
+|**Session:** Publish|X||||||||
+|**Session:** UnPublish|X||||||||
+|**Session:** Add Objective|X||||||||
+|**Session:** Edit Objective|X||||||||
+|**Session:** Delete Objective|X||||||||
+|**Session:** Add/Remove Objective Parent Objective|X||||||||
+|**Session:** Add/Remove Objective MeSH Term|X||||||||
+|**Session:** Add Term|X||||||||
+|**Session:** Remove Term|X||||||||
+|**Session:** Add Mesh|X||||||||
+|**Session:** Remove Mesh|X||||||||
+|**Session:** Link Learning Material|X||||||||
+|**Session:** Add new Learning Material|X||||||||
+|**Session:** Edit LM Link|X||||||||
+||||||||||
 
 
 [Matrix of permissions](https://github.com/ilios/ilios/wiki/Permissions-Matrix-(proposed))
