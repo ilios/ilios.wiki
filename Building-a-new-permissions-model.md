@@ -144,13 +144,14 @@ Roles will be derived from a users relationships.  The places a user is connecte
 
 ||root|school director|school admin|program director|course director|course admin|session admin|session instructor|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**School:** add/ schools|X||||||||
+|**School:** add schools|X||||||||
 |**School:** delete schools|X||||||||
 |**School:** modify schools|X||||||||
+|**School:** create/modify/delete competency|X||||||||
 ||||||||||
 |**Program:** add/mod/delete programs|X||||||||
 |**Program:** add/mod/delete program years|X||||||||
-|**Program:** add/mod/delete competency lists|X||||||||
+|**Program:** link/unlink competency lists|X||||||||
 |**Program:** add/mod/delete vocabularies|X||||||||
 |**Program:** add/mod/disable users|X||||||||
 |**Program:** update users from sync|X||||||||
