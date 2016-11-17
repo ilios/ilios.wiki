@@ -144,7 +144,9 @@ Roles will be derived from a users relationships.  The places a user is connecte
 
 ||root|school director|school admin|program director|course director|course admin|session admin|session instructor|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**School:** add/mod/delete schools|X||||||||
+|**School:** add/ schools|X||||||||
+|**School:** delete schools|X||||||||
+|**School:** modify schools|X||||||||
 ||||||||||
 |**Program:** add/mod/delete programs|X||||||||
 |**Program:** add/mod/delete program years|X||||||||
