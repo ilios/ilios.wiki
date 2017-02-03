@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* PHP 5.4+
+* PHP 5.6+
 * Composer
 * GitHub account
 
