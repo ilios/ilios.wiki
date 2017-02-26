@@ -3,6 +3,7 @@
 ---
 * [Does Ilios have a size limit on Learning Materials?](https://github.com/ilios/ilios/wiki/FAQS#q-does-ilios-have-a-size-limit-on-learning-materials)
 * [When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?](https://github.com/ilios/ilios/wiki/FAQS#q-when-you-roll-over-a-course-in-ilios-from-one-year-to-the-next-will-it-keep-all-its-associated-data-and-relationships)
+* [ Can I copy a single Session from one course to another?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-copy-a-single-session-from-one-course-to-another)
 * [Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-cut-and-paste-learning-objectives-from-microsoft-word-or-similar-robust-word-processing-applications-into-ilios)
 * [Is the Ilios database available in db platforms other than MySQL?](https://github.com/ilios/ilios/wiki/FAQS#q-is-the-ilios-database-available-in-db-platforms-other-than-mysql)
 * [Can I get a diagram of the database?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-get-a-diagram-of-the-database)
@@ -18,6 +19,9 @@
 * [Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-store-protected-hipaa-ferpa-phi-ephi-information-in-ilios)
 * [How often are new versions of ilios released, and where can I get updates?] (https://github.com/ilios/ilios/wiki/FAQS#q-how-often-are-new-versions-of-ilios-released-and-where-can-i-get-updates)
 * [How do I use Ilios to upload to the AAMC Curriculum Inventory?](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-use-ilios-to-upload-to-the-aamc-curriculum-inventory)
+* [Can I copy a Curriculum Inventory Report from one year to the next?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-copy-a-curriculum-inventory-reoprt-from-one-year-to-the-next)
+* [Can I set the order in which learning materials are displayed to my students?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-set-the-order-in-which-learning-materials-are-displayed-to-my-students)
+* [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-search-in-vocabulary-terms-using-the-myreports-tool)
 
 ---
 
@@ -74,6 +78,12 @@ REFERENCES:
 
 ----
 
+### **_Q: Can I copy a single Session from one course to another?_**
+
+**_A: Yes!_** Sessions can be copied from one course to any other target course, even into the same course where it currently exists. Just click on the copy icon in the upper right of the selected session, choose your target course, and save.
+
+----
+
 ### **_Q: Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?_**
 
 **_A: No!_**
@@ -125,7 +135,7 @@ It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-The
  
 **_A: Of course you can._** 
 
-**But** -- if you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
+**But** -- we don't recommend it. If you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
 
 ----
  
@@ -156,7 +166,7 @@ REFERENCES:
 
 Second, _Academic Year_ also defines the calendar time between two specific dates which correspond to a single annual cycle in the curriculum (eg, an LCME “year”). In the current version of Ilios this value is a “baked in” configuration, with the academic year beginning July 1 and ending June 30 of the following calendar year. In future releases, we expect the academic year to be configurable by each school. As more and more curricula develop models independent of the concept of “year” (focusing more on phase and level), we will still need to track and associate these phases to a given annual cycle (or “academic year”) in order to appropriately report out to accrediting groups, as well as to identify associations with students in regard to registration, matriculation, time to graduation, etc. We will continue to refine the Ilios model to stay ahead of this progress in the community, and to provide additional tools and methods to address the ever-changing innovations being introduced to health professions curricula.
 
----
+----
 
 ### **_Q: How do I change the color of a session type in the calendar?_**
 
@@ -174,9 +184,9 @@ And now you have a session type of Interactive Lecture with a color of blue. Rem
 
 In Ilios 3.0. color is managed in the calendar CSS.
 
----
+----
 
-### **_Q:  Can you retroactively create courses in Ilios for a previous year?_**
+### **_Q:  Can you retroactively create courses in Ilios for previous years?_**
 
 **_A:_ No.**
 
@@ -185,7 +195,7 @@ While there is no way to override this from the UI of Ilios, in 2.4 you can stil
 
 This should not be a regular action after implementation, as it will negatively impact the ability to accurately report out for accreditation and related auditable matters.
  
----
+----
 
 ### **_Q: Can I get my Ilios Calendar to synchronize to my phone automatically?_**
 
@@ -193,13 +203,13 @@ This should not be a regular action after implementation, as it will negatively 
 
 Mobile sync has been one of the most sought after features by our student users; **beginning with version 2.4**, this feature is available to all users using the rss/sync icon above the calendar display.
 
----
+----
 
 ### **_Q: Can I add different Session Types for Ilios?_**
 
 **_A:_ Yes!**
 
-Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). 
+Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. In 2.4.x, Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). 
 
 If you ARE participating in the AAMC curriculum inventory project, be aware that the default recommended instructional and assessment methods listed are the only values that will be accepted into the national upload at this time. Any non-standard entries will require a mapping to cross-reference them to those standards. So you can still add any other session types you wish into Ilios; but if you want them to be included in your curriculum inventory export, you will need to map them to one of the existing values already in the system.
 Similarly, while Ilios allows for the use of any competency framework model of up to two tiers of hierarchy, for purposes of the AAMC curriculum inventory your local competency framework must map to the values provided in the AAMC aggregate data. Ilios provides a table for managing and maintaining this mapping.
@@ -208,7 +218,7 @@ REFERENCES
 
 _See_: [https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf](https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf)
 
----
+----
 
 ### **_Q: Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?_**
 
@@ -216,7 +226,7 @@ _See_: [https://www.aamc.org/download/273966/data/cistandardizedvocablist.pdf](h
 
 Whether as part of the curriculum structure, or within learning materials, it is never a good idea to store HIPAA or FERPA protected data within Ilios. Despite the security in place on the application, the nature of how the data is distributed to students and used allows for the misuse and/or abuse of protected information, regardless of any safety features that may be put in place. _It is never a good idea to store protected information where it may be searched, downloaded, or distributed beyond the boundaries of a secure system._
 
----
+----
 
 ### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
 
@@ -225,10 +235,28 @@ Whether as part of the curriculum structure, or within learning materials, it is
 If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:  
  [https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
 
----
+----
 
 ### **_Q: How do I use Ilios to upload to the AAMC Curriculum Inventory?_**
 
 **_A: Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the latest [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides) (v2.4.5 and above), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
 
----
+----
+
+### **_Q: Can I copy a Curriculum Inventory Report from one year to the next?_**
+
+**_A: Yes! just click on the rollover icon at the top of your desired CI report page, as you would for a course, and the entire structure of the report will be copied over into your target year. You will still need to populate the courses associated with each sequence block, but the overall block structure of the report will be automatically created for you.
+
+----
+
+### **_Q: Can I set the order in which learning materials are displayed to my students?_**
+
+**_A: Yes! Learning Materials (LMs) are by default shown in the order they are added to a course or session. But you can always set the order for their display by using the drag and drop ordering tool in the course or session LM section you are working with.
+
+----
+
+#### **_Q: Can I search in vocabulary terms using the MyReports tool?_**
+
+**_A: Yes! Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
+
+-----
