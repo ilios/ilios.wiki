@@ -19,9 +19,9 @@
 * [Is it a good idea to store protected (HIPAA, FERPA; PHI, ePHI) information in Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-store-protected-hipaa-ferpa-phi-ephi-information-in-ilios)
 * [How often are new versions of ilios released, and where can I get updates?] (https://github.com/ilios/ilios/wiki/FAQS#q-how-often-are-new-versions-of-ilios-released-and-where-can-i-get-updates)
 * [How do I use Ilios to upload to the AAMC Curriculum Inventory?](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-use-ilios-to-upload-to-the-aamc-curriculum-inventory)
-* [Can I copy a Curriculum Inventory Report from one year to the next?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-copy-a-curriculum-inventory-reoprt-from-one-year-to-the-next)
-* [Can I set the order in which learning materials are displayed to my students?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-set-the-order-in-which-learning-materials-are-displayed-to-my-students)
-* [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-search-in-vocabulary-terms-using-the-myreports-tool)
+* [Can I copy a Curriculum Inventory Report from one year to the next?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-copy-a-curriculum-inventory-reoprt-from-one-year-to-the-next)
+* [Can I set the order in which learning materials are displayed to my students?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-set-the-order-in-which-learning-materials-are-displayed-to-my-students)
+* [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-search-in-vocabulary-terms-using-the-myreports-tool)
 * [How often is Ilios updated?](https://github.com/ilios/ilios/wiki/FAQS#q-how-often-is-ilios-updated)
 
 ---
