@@ -231,7 +231,7 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 ### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
 
-**_A:_** Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. With our new frontend CDN deployment for Ilios 3.0, you will be able to have new UI enhancements automatically deployed without the need for code downloads (or determine how and when to update the UI yourself). With the core code, new minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. The API will have major versions released on a rolling 18 month cycle.
+**_A:_ Frequently!** Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. Ilios is currently (2017) updated on a rolling weekly schedule; with our new frontend CDN deployment for Ilios 3.0, new UI enhancements are deployed on a weekly basis without the need for code downloads. With the core code, new releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 2-4 weeks (sometimes a little sooner, sometimes a little later). The API will have major versions released on a rolling 18 month cycle.
 
 If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:  
  [https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
@@ -261,7 +261,3 @@ If you want to be alerted to new releases, you can subscribe to our Public Relea
 **_A:_ Yes!** Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
 
 -----
-
-### **_Q: How often is Ilios updated?
-
-**_A:_ Frequently.** Ilios is currently (2017) updated on a rolling weekly schedule; new versioned updates to the core code and API are rolled out every two weeks, while updates to the frontend code (what you see in your browser) and the calendar displays are rolled out weekly. For more information about the structure of the frontend/backend code, and how we deliver it, please see the readme file of the code at /ilios/ilios. 
