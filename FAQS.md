@@ -27,7 +27,7 @@
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
-**_A: in 2.4? Yes! in 3.0? Not Really!_**
+**_A:_ in 2.4? Yes! in 3.0? Not Really!**
 
 Ilios 2.4 enforces a hard file-upload-size-limit for learning materials of 105MB. In Ilios 3, the size limit will be controlled by your server PHP settings noted below. We still recommend **not** uploading files of a size greater than ~50MB.
 
@@ -60,7 +60,7 @@ REFERENCES:
 
 ### **_Q: When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?_**
 
-**_A: Yes -- Mostly._**
+**_A:_ Yes -- Mostly.**
 
 A course will carry along with it all the basic course data: sessions and their objectives and attributes, including links to course objectives, the course definition and its attributes, all learning materials, assigned topics and MeSH terms, etc. A user has the option of replicating all the scheduled offerings from the original course, and placing them on the calendar for the new course. This is the default option; you may also choose to create the new course without scheduled offerings, retaining only the course and session curricular data.
 
@@ -86,7 +86,7 @@ REFERENCES:
 
 ### **_Q: Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?_**
 
-**_A: No!_**
+**_A:_ No!**
 
 Despite the ability to paste pretty much anything into the entry field for a learning objective in Ilios, it is _never_ a good idea to cut and paste from MS Word into a web application without first cleaning up the entry via a simple text editor (like textpad, or notepad). The reason for this is two-fold:
 
@@ -109,7 +109,7 @@ _see_ [Troubleshooting: Dealing with Character Encoding Issues] (https://github.
 
 ### **_Q: Is the Ilios database available in db platforms other than MySQL?_**
  
-**_A: No._**
+**_A:_ No.**
 
 Ilios is strictly a MySQL data application. MSSQL, Oracle, and other platforms are not currently supported, and there is no current plan for porting to them. Because Ilios is an open source application, we do not expect to make the database available on any proprietary platforms.
  
@@ -117,7 +117,7 @@ Ilios is strictly a MySQL data application. MSSQL, Oracle, and other platforms a
 
 ### **_Q: Can I get a diagram of the database?_**
  
-**_A: Yes!_**
+**_A:_ Yes!**
 
 A snapshot is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). The schematic is updated whenever major modifications are made to the data model. However, please note that with the release of version 3.0, the schema will be getting frequent (~monthly) modifications to allow rapid development and deployment of new features and enhancements. We urge all users to begin migrating their affiliated systems from database connections to using the Ilios API.
 
@@ -125,7 +125,7 @@ A snapshot is available [here](https://github.com/ilios/ilios/wiki/Database---Wh
 
 ### **_Q: Is there a data dictionary available?_**
  
-**_A: Yes!_** 
+**_A:_ Yes!** 
 
 It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-There). This is still a work in progress, and we will be updating it as frequently as we are able. Comments and additions are welcome; please post them to the forums or email them to [support@iliosproject.org](mailto:support@iliosproject.org).
  
@@ -133,7 +133,7 @@ It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-The
 
 ### **_Q: Can we modify the data model for our own deployment?_**
  
-**_A: Of course you can._** 
+**_A:_ Of course you can.** 
 
 **But** -- we don't recommend it. If you do, you will need to maintain any customizations independently of official upgrades and releases, and we cannot guarantee that your changes will conform with future development. If you fork the code here on GitHub, and keep your modifications here, it is really helpful to us and to others for seeing what is being done and what various schools feel they need that is not yet in the model.
 
@@ -141,7 +141,7 @@ It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-The
  
 ### **_Q: Is it safe to run large reports against the live database?_**
  
-**_A: Safe? yes. Smart? Not so much._** 
+**_A:_ Safe? yes. Smart? Not so much.** 
 
 As with any active data system, we strongly encourage the use with Ilios 2.4 of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
 
@@ -170,7 +170,7 @@ Second, _Academic Year_ also defines the calendar time between two specific date
 
 ### **_Q: How do I change the color of a session type in the calendar?_**
 
-**_A:_** Add a custom css record.
+**_A:_ Add a custom css record.**
 
 In Ilios 2.4, the session colors are controlled by information in two places: first, in the database table `session_type` using the attribute `session_type_css_class`, and then in the application file `application/views/css/session-types.css`. All the default color styles are set here on implementation. Should you choose to modify them, or add additional styles, the way to do so is by using the file `application/views/css/csutom.css`, which will overwrite or add any custom values to Ilios as entered. Using an example from SUNY Downstate, who wanted to provide an session type (instructional method) of Interactive Lecture with a new color style, here's how they did it:
 
@@ -199,7 +199,7 @@ This should not be a regular action after implementation, as it will negatively 
 
 ### **_Q: Can I get my Ilios Calendar to synchronize to my phone automatically?_**
 
-**_A:_ Yes!
+**_A:_ Yes!**
 
 Mobile sync has been one of the most sought after features by our student users; **beginning with version 2.4**, this feature is available to all users using the rss/sync icon above the calendar display.
 
@@ -230,7 +230,7 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 ### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
 
-**_A: Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. With our new frontend CDN deployment for Ilios 3.0, you will be able to have new UI enhancements automatically deployed without the need for code downloads (or determine how and when to update the UI yourself). With the core code, new minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. The API will have major versions released on a rolling 18 month cycle.
+**_A:_** Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. With our new frontend CDN deployment for Ilios 3.0, you will be able to have new UI enhancements automatically deployed without the need for code downloads (or determine how and when to update the UI yourself). With the core code, new minor releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 6-8 weeks (sometimes a little sooner, sometimes a little later). These often include bug fixes and code quality improvements, along with minor feature updates. Major releases are available every 4-6 months, and usually include feature enhancements and additions, as well as minor bug fixes. The API will have major versions released on a rolling 18 month cycle.
 
 If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:  
  [https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
@@ -239,24 +239,24 @@ If you want to be alerted to new releases, you can subscribe to our Public Relea
 
 ### **_Q: How do I use Ilios to upload to the AAMC Curriculum Inventory?_**
 
-**_A: Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the latest [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides) (v2.4.5 and above), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
+**_A:_** Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the latest [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides) (v2.4.5 and above), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
 
 ----
 
 ### **_Q: Can I copy a Curriculum Inventory Report from one year to the next?_**
 
-**_A: Yes! just click on the rollover icon at the top of your desired CI report page, as you would for a course, and the entire structure of the report will be copied over into your target year. You will still need to populate the courses associated with each sequence block, but the overall block structure of the report will be automatically created for you.
+**_A:_ Yes!** just click on the rollover icon at the top of your desired CI report page, as you would for a course, and the entire structure of the report will be copied over into your target year. You will still need to populate the courses associated with each sequence block, but the overall block structure of the report will be automatically created for you.
 
 ----
 
 ### **_Q: Can I set the order in which learning materials are displayed to my students?_**
 
-**_A: Yes! Learning Materials (LMs) are by default shown in the order they are added to a course or session. But you can always set the order for their display by using the drag and drop ordering tool in the course or session LM section you are working with.
+**_A:_ Yes!** Learning Materials (LMs) are by default shown in the order they are added to a course or session. But you can always set the order for their display by using the drag and drop ordering tool in the course or session LM section you are working with.
 
 ----
 
 #### **_Q: Can I search in vocabulary terms using the MyReports tool?_**
 
-**_A: Yes! Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
+**_A:_ Yes!** Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
 
 -----
