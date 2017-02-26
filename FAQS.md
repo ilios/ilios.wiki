@@ -22,6 +22,7 @@
 * [Can I copy a Curriculum Inventory Report from one year to the next?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-copy-a-curriculum-inventory-reoprt-from-one-year-to-the-next)
 * [Can I set the order in which learning materials are displayed to my students?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-set-the-order-in-which-learning-materials-are-displayed-to-my-students)
 * [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-search-in-vocabulary-terms-using-the-myreports-tool)
+* [How often is Ilios updated?](https://github.com/ilios/ilios/wiki/FAQS#q-how-often-is-ilios-updated)
 
 ---
 
@@ -255,8 +256,12 @@ If you want to be alerted to new releases, you can subscribe to our Public Relea
 
 ----
 
-#### **_Q: Can I search in vocabulary terms using the MyReports tool?_**
+### **_Q: Can I search in vocabulary terms using the MyReports tool?_**
 
 **_A:_ Yes!** Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
 
 -----
+
+### **_Q: How often is Ilios updated?
+
+**_A:_ Frequently.** Ilios is currently (2017) updated on a rolling weekly schedule; new versioned updates to the core code and API are rolled out every two weeks, while updates to the frontend code (what you see in your browser) and the calendar displays are rolled out weekly. For more information about the structure of the frontend/backend code, and how we deliver it, please see the readme file of the code at /ilios/ilios. 
