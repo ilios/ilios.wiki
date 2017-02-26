@@ -22,7 +22,6 @@
 * [Can I copy a Curriculum Inventory Report from one year to the next?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-copy-a-curriculum-inventory-reoprt-from-one-year-to-the-next)
 * [Can I set the order in which learning materials are displayed to my students?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-set-the-order-in-which-learning-materials-are-displayed-to-my-students)
 * [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-search-in-vocabulary-terms-using-the-myreports-tool)
-* [How often is Ilios updated?](https://github.com/ilios/ilios/wiki/FAQS#q-how-often-is-ilios-updated)
 
 ---
 
