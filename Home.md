@@ -12,16 +12,16 @@ As we flesh out our presence, we will be migrating a whole host of our existing 
 
 > [On Authorization](https://github.com/ilios/ilios/wiki/Authorization)
 
-> [All About Using 'My Reports'] (https://github.com/ilios/ilios/wiki/Ilios-Dashboard-Reports-Grid)
+> [All About Using 'My Reports'](https://github.com/ilios/ilios/wiki/Ilios-Dashboard-Reports-Grid)
 
-> [Database General Information] (https://github.com/ilios/ilios/wiki/Database---What's-There)
+> [Database General Information](https://github.com/ilios/ilios/wiki/Database---What's-There)
 
-> [Data Model] (https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp; 
+> [Data Model](https://github.com/ilios/ilios/wiki/Database-ERD) &nbsp;&nbsp; 
 
-> [Troubleshooting] (https://github.com/ilios/ilios/wiki/Troubleshooting)
+> [Troubleshooting](https://github.com/ilios/ilios/wiki/Troubleshooting)
 
-> [Coding Standards for PHP] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-PHP)
+> [Coding Standards for PHP](https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-PHP)
 
-> [Coding Standards for JavaScript] (https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-JavaScript)
+> [Coding Standards for JavaScript](https://github.com/ilios/ilios/wiki/Ilios-Coding-Standards-for-JavaScript)
 
 > [Setting up an Ilios Dev Instance with Vagrant](https://github.com/ilios/ilios/wiki/Installing-a-Virtual-Development-Instance-of-Ilios)
