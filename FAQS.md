@@ -1,6 +1,7 @@
 ( _this page will continue to be expanded as we collect common questions and answers, and as new items arise they will be shared via the ilios mailing lists as well_ )
 
 ---
+* [Can the Ilios UI be customized?](https://github.com/ilios/ilos/wiki/FAQS#q-can-the-ilios-ui-be-customized)
 * [Does Ilios have a size limit on Learning Materials?](https://github.com/ilios/ilios/wiki/FAQS#q-does-ilios-have-a-size-limit-on-learning-materials)
 * [When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?](https://github.com/ilios/ilios/wiki/FAQS#q-when-you-roll-over-a-course-in-ilios-from-one-year-to-the-next-will-it-keep-all-its-associated-data-and-relationships)
 * [Can I copy a single Session from one course to another?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-copy-a-single-session-from-one-course-to-another)
@@ -24,6 +25,14 @@
 * [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-search-in-vocabulary-terms-using-the-myreports-tool)
 
 ---
+
+### **_Q: Can the Ilios UI be customized?_**
+
+**_A:_ Yes!**
+
+Beginning with version 3.31.0, schools have the ability to customize headers, colors, and logos for Ilios. Information about how to implement these customizations is available at [https://github.com/ilios/ilios/blob/master/ILIOS_CUSTOM_THEMING.md](https://github.com/ilios/ilios/blob/master/ILIOS_CUSTOM_THEMING.md)
+
+----
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
