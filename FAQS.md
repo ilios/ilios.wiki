@@ -191,7 +191,7 @@ In Ilios 2.4, the session colors are controlled by information in two places: fi
 
 And now you have a session type of Interactive Lecture with a color of blue. Remember: whenever you alter information on the UI / client layer of Ilios, you'll need to force the cache to refresh for your users. The easiest way to implement a 'cache buster' is bumping up the "ilios_revision" value at the end of your "ilios.php" file. see [https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226](https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226)
 
-In Ilios 3.0. color is managed in the calendar CSS.
+In Ilios 3.0. color is managed in the calendar CSS, along with the crosswalk mapping information in the session_type table. Beginning with version 3.32.0, ability to update the colors will be available as part of the school configuration tools.
 
 ----
 
