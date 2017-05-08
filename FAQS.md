@@ -231,7 +231,9 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 ### **_Q: How often are new versions of Ilios released, and where can I get updates?_**
 
-**_A:_ Frequently!** Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. Ilios is currently (2017) updated on a rolling weekly schedule; with our new frontend CDN deployment for Ilios 3.0, new UI enhancements are deployed on a weekly basis without the need for code downloads. With the core code, new releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 2-4 weeks (sometimes a little sooner, sometimes a little later). The API will have major versions released on a rolling 18 month cycle.
+**_A:_ Frequently!** 
+
+Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. Ilios is currently (2017) updated on a rolling weekly schedule; with our new frontend CDN deployment for Ilios 3.0, new UI enhancements are deployed on a weekly basis without the need for code downloads. With the core code, new releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 2-4 weeks (sometimes a little sooner, sometimes a little later). The API will have major versions released on a rolling 18 month cycle.
 
 If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:  
  [https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
@@ -246,18 +248,24 @@ If you want to be alerted to new releases, you can subscribe to our Public Relea
 
 ### **_Q: Can I copy a Curriculum Inventory Report from one year to the next?_**
 
-**_A:_ Yes!** just click on the rollover icon at the top of your desired CI report page, as you would for a course, and the entire structure of the report will be copied over into your target year. You will still need to populate the courses associated with each sequence block, but the overall block structure of the report will be automatically created for you.
+**_A:_ Yes!** 
+
+just click on the rollover icon at the top of your desired CI report page, as you would for a course, and the entire structure of the report will be copied over into your target year. You will still need to populate the courses associated with each sequence block, but the overall block structure of the report will be automatically created for you.
 
 ----
 
 ### **_Q: Can I set the order in which learning materials are displayed to my students?_**
 
-**_A:_ Yes!** Learning Materials (LMs) are by default shown in the order they are added to a course or session. But you can always set the order for their display by using the drag and drop ordering tool in the course or session LM section you are working with.
+**_A:_ Yes!** 
+
+Learning Materials (LMs) are by default shown in the order they are added to a course or session. But you can always set the order for their display by using the drag and drop ordering tool in the course or session LM section you are working with.
 
 ----
 
 ### **_Q: Can I search in vocabulary terms using the MyReports tool?_**
 
-**_A:_ Yes!** Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
+**_A:_ Yes!** 
+
+Terms from any vocabulary can be selected as part of a MyReports inquiry into the system.
 
 -----
