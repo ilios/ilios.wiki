@@ -179,19 +179,11 @@ Second, _Academic Year_ also defines the calendar time between two specific date
 
 ### **_Q: How do I change the color of a session type in the calendar?_**
 
-**_A:_ Add a custom css record.**
+**_A:_ Modify the Session Type Record in the School Administration tab.**
 
-In Ilios 2.4, the session colors are controlled by information in two places: first, in the database table `session_type` using the attribute `session_type_css_class`, and then in the application file `application/views/css/session-types.css`. All the default color styles are set here on implementation. Should you choose to modify them, or add additional styles, the way to do so is by using the file `application/views/css/csutom.css`, which will overwrite or add any custom values to Ilios as entered. Using an example from SUNY Downstate, who wanted to provide an session type (instructional method) of Interactive Lecture with a new color style, here's how they did it:
+Starting with Ilios 3.32.0, color display, along with other attributes, can be managed directly in the UI on the School Administration page. Simply select the Session Type you wish to modify, and choose your desired color, and save.
 
->   1. Specify the new `session_type_css_class` in the `session_type` table. 
->      For example: For session type _Interactive Lecture_ specify a css class `interactive_lecture`
->   2. Add the session-type-css-class to the `/application/views/css/custom.css` file: 
-
-> .dhx_cal_event_clear.interactive_lecture, .dhx_cal_event.interactive_lecture .dhx_body, .session-type-legend.interactive_lecture { background-color: #87cdfa; }
-
-And now you have a session type of Interactive Lecture with a color of blue. Remember: whenever you alter information on the UI / client layer of Ilios, you'll need to force the cache to refresh for your users. The easiest way to implement a 'cache buster' is bumping up the "ilios_revision" value at the end of your "ilios.php" file. see [https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226](https://github.com/ilios/ilios/blob/v2.2.1/web/application/config/default.ilios.php#L226)
-
-In Ilios 3.0. color is managed in the calendar CSS, along with the crosswalk mapping information in the session_type table. Beginning with version 3.32.0, ability to update the colors will be available as part of the school configuration tools.
+Please note that attributes of Session Type other than color can only be modified when the session type is *not* in use. Once linked to any activity, only session color can be modified for Session Types in use.
 
 ----
 
@@ -218,7 +210,7 @@ Mobile sync has been one of the most sought after features by our student users;
 
 **_A:_ Yes!**
 
-Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. In 2.4.x, Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). 
+Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. In 2.4.x, Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). In 3.32.0 and above, colors are managed directly in the UI.
 
 If you ARE participating in the AAMC curriculum inventory project, be aware that the default recommended instructional and assessment methods listed are the only values that will be accepted into the national upload at this time. Any non-standard entries will require a mapping to cross-reference them to those standards. So you can still add any other session types you wish into Ilios; but if you want them to be included in your curriculum inventory export, you will need to map them to one of the existing values already in the system.
 Similarly, while Ilios allows for the use of any competency framework model of up to two tiers of hierarchy, for purposes of the AAMC curriculum inventory your local competency framework must map to the values provided in the AAMC aggregate data. Ilios provides a table for managing and maintaining this mapping.
