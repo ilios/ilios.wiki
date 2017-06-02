@@ -3,6 +3,7 @@
 ---
 * [Can the Ilios UI be customized?](https://github.com/ilios/ilos/wiki/FAQS#q-can-the-ilios-ui-be-customized)
 * [Does Ilios have a size limit on Learning Materials?](https://github.com/ilios/ilios/wiki/FAQS#q-does-ilios-have-a-size-limit-on-learning-materials)
+* [Can I modify the description of a Learning Material?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-modify-the-description-of-a-learning-material)
 * [When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?](https://github.com/ilios/ilios/wiki/FAQS#q-when-you-roll-over-a-course-in-ilios-from-one-year-to-the-next-will-it-keep-all-its-associated-data-and-relationships)
 * [Can I copy a single Session from one course to another?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-copy-a-single-session-from-one-course-to-another)
 * [Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-cut-and-paste-learning-objectives-from-microsoft-word-or-similar-robust-word-processing-applications-into-ilios)
@@ -64,6 +65,17 @@ REFERENCES:
 [http://www.php.net/manual/en/ini.core.php#ini.post-max-size](http://www.php.net/manual/en/ini.core.php#ini.post-max-size)
 
 [http://www.php.net/manual/en/ini.core.php#ini.upload-max-filesize](http://www.php.net/manual/en/ini.core.php#ini.upload-max-filesize)
+
+----
+### **_Q: Can I modify the description of a Learning material?_**
+
+**_A:_** Learning Materials have a number of editable fields to allow for descriptive information, but they can (and should) be used in different ways, and have different applications.
+
+The `Description` field is entered when a material is first loaded into the system; it is meant to describe the file or asset broadly -- a sort of abstract if you will -- and once entered, is not editable.
+
+The `Instructional Notes` field is entered whenever a learning material is associated to a course or session in the curriculum. It is editable, and unique to that particular use of the learning material. In addition, it can be set to be shown or hidden from learners, depending on what information is desired in that space. It is editable at any time by users with appropriate permissions.
+
+So: if the description of a file is absent or lacking content when you associate to the curriculum, you can always add the information you want displayed in the `Instructional Notes` field. When used in conjunction with one another, these two fields can provide robust detail regarding content and usage of learning materials.
 
 ----
 
