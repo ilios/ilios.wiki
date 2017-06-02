@@ -3,7 +3,7 @@
 ---
 * [Can the Ilios UI be customized?](https://github.com/ilios/ilos/wiki/FAQS#q-can-the-ilios-ui-be-customized)
 * [Does Ilios have a size limit on Learning Materials?](https://github.com/ilios/ilios/wiki/FAQS#q-does-ilios-have-a-size-limit-on-learning-materials)
-* [Can I modify the description of a Learning Material?](https://github.com/ilios/ilios/wiki/FAQS#q-can-I-modify-the-description-of-a-learning-material)
+* [Can I modify the description of a Learning Material?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-modify-the-description-of-a-learning-material)
 * [When you roll over a course in Ilios from one year to the next, will it keep all its associated data and relationships?](https://github.com/ilios/ilios/wiki/FAQS#q-when-you-roll-over-a-course-in-ilios-from-one-year-to-the-next-will-it-keep-all-its-associated-data-and-relationships)
 * [Can I copy a single Session from one course to another?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-copy-a-single-session-from-one-course-to-another)
 * [Is it a good idea to cut and paste learning objectives from Microsoft Word or similar robust word processing applications into Ilios?](https://github.com/ilios/ilios/wiki/FAQS#q-is-it-a-good-idea-to-cut-and-paste-learning-objectives-from-microsoft-word-or-similar-robust-word-processing-applications-into-ilios)
