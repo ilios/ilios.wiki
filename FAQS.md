@@ -26,7 +26,6 @@
 * [Can I search in vocabulary terms using the MyReports tool?](https://github.com/ilios/ilios/wiki/FAQS#q-can-i-search-in-vocabulary-terms-using-the-myreports-tool)
 
 ---
-
 ### **_Q: Can the Ilios UI be customized?_**
 
 **_A:_ Yes!**
