@@ -30,7 +30,7 @@
 
 **_A:_ Yes!**
 
-Beginning with version 3.31.0, schools have the ability to customize headers, colors, and logos for Ilios. Information about how to implement these customizations is available at [https://github.com/ilios/ilios/blob/master/ILIOS_CUSTOM_THEMING.md](https://github.com/ilios/ilios/blob/master/ILIOS_CUSTOM_THEMING.md)
+Beginning with version 3.31.0, schools have the ability to customize headers, colors, and logos for Ilios. Information about how to implement these customizations is available at [https://github.com/ilios/ilios/blob/master/docs/custom_theming.md](https://github.com/ilios/ilios/blob/master/docs/custom_theming.md)
 
 ----
 
