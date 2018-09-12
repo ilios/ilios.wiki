@@ -194,11 +194,16 @@ ORDER BY o.objective_id, c.competency_id
 
 ### Mapping Instructional and Assessment Methods
 
-The instructional and assessment methods used locally by your institution must be mapped to the AAMC-required vocabulary to upload to the national portal. The default mappings are loaded into Ilios in the `/database/install/data_population/curriculum_inventory.sql` script. The AAMC methods are loaded from this script as well. The AAMC codes and methods are maintained in the table `aamc_method`; the crosswalk mapping data is maintained in the table `session_type_x_aamc_method`.
+[NOTE: In Ilios 3 This mapping is now managed directly through the `session type` management section of the UI, in School Management. Please refer to the user guide for more information.]
+ The instructional and assessment methods used locally by your institution must be mapped to the AAMC-required vocabulary to upload to the national portal. The default mappings are loaded into Ilios in the `/database/install/data_population/curriculum_inventory.sql` script. The AAMC methods are loaded from this script as well. The AAMC codes and methods are maintained in the table `aamc_method`; the crosswalk mapping data is maintained in the table `session_type_x_aamc_method`.
 
 To take full advantage of these tables, you should also make sure to completely populate your `session_type` table to fully identify both instructional and assessment methods, and to flag assessment methods as either formative or summative.
 
 In the `session_type` table, each entry includes attributes for `assessment` and `assessment_option_id`.
 In the `assessment` field, a `0` identifies the entry as an instructional (ie, NOT an assessment) method. A `1` identifies it as an assessment. The `assessment_option_id` field can have one of three values: `NULL`, which identifies the entry as an instructional (ie, NOT an assessment) method; `1` to mark the assessment method as Summative, and `2` to mark the assessment method as Formative. For assessment methods which can be either formative or summative, we recommend making two different entries, and noting the difference in the title.
+
+### Mapping Instructional Resources
+
+The default vocabulary provided in the codeabase of Ilios 3 is automatically mapped to the AAMC standard resource codes. If you do not have this vocabulary loaded in your instance, or require further information or assistance, please contact support@iliosproject.org
 
 For more information on the data tables, please refer to the [data dictionary](https://www.dropbox.com/sh/236qrua2jfn6mfe/AAAgPYLUaBEYOBKmAftvAxToa?dl=0).
