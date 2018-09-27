@@ -119,75 +119,53 @@ In order to map your local competencies to the PCRS, the following steps are tak
 Run the following query (or something similar) to identify the parent competencies of your program objectives:
 
 ```sql
-SELECT o.objective_id AS "Obj.ID", 
-CONCAT(LEFT(o.title,40),'...') AS "Program Objective",  
-o.competency_id AS "Comp.ID",  
-c.title AS "competency", 
-pcrs.pcrs_id AS "pcrs" 
+SELECT 
+o.competency_id AS 'Competency ID',  
+c.title AS 'Competency Description', 
+o.objective_id AS 'Objective ID', 
+CONCAT(LEFT(o.title,90),'...') AS 'Program Objective',  
+pcrs.pcrs_id AS 'PCRS ID',
+aamc_pcrs.description AS ' PCRS Description'
 FROM  objective o  
 JOIN competency c ON o.competency_id = c.competency_id  
 JOIN competency_x_aamc_pcrs pcrs ON c.competency_id = pcrs.competency_id
+JOIN aamc_pcrs ON pcrs.pcrs_id = aamc_pcrs.pcrs_id
 WHERE objective_id IN (
   SELECT objective_id FROM program_year_x_objective
-  WHERE program_year_id = [the program_year_id of your most current program year for the program being reported]) 
+  WHERE program_year_id = [the program_year_id of your most current program year for the program being reported] )
 ORDER BY o.objective_id, c.competency_id
 ```
 
 
-| Obj.ID | Program Objective | Comp.ID | competency | pcrs |
-| ------ | ----------------- | ------  | ---------- | ---- |
-| 72125 | Gather complete and focused histories in... | 7 | History Taking | aamc-pcrs-comp-c0101 |
-| 72126 | Conduct relevant, complete, and focused ... | 8 | Physical Exam | aamc-pcrs-comp-c0102 |
-| 72127 | Present encounters including reporting o... | 9 | Oral Case Presentation | aamc-pcrs-comp-c0106 |
-| 72128 | Document encounters including reporting ... | 10 | Medical Notes | aamc-pcrs-comp-c0405 |
-| 72129 | Perform common procedures safely and cor... | 11 | Procedures and Skills | aamc-pcrs-comp-c0101 |
-| 72130 | Follow universal precautions and sterile... | 11 | Procedures and Skills | aamc-pcrs-comp-c0101 |
-| 72131 | Demonstrate confidence and efficacy with... | 12 | Patient Management | aamc-pcrs-comp-c0108 |
-| 72131 | Demonstrate confidence and efficacy with... | 12 | Patient Management | aamc-pcrs-comp-c0103 |
-| 72134 | Establish and maintain knowledge necessa... | 14 | Knowledge for Practice | aamc-pcrs-comp-c0201 |
-| 72134 | Establish and maintain knowledge necessa... | 14 | Knowledge for Practice | aamc-pcrs-comp-c0310 |
-| 72135 | Demonstrate curiosity, objectivity, and ... | 14 | Knowledge for Practice | aamc-pcrs-comp-c0201 |
-| 72135 | Demonstrate curiosity, objectivity, and ... | 14 | Knowledge for Practice | aamc-pcrs-comp-c0310 |
-| 72136 | Select, justify and interpret diagnostic... | 13 | Problem-Solving and Diagnosis | aamc-pcrs-comp-c0203 |
-| 72137 | Use information technology to access onl... | 15 | Information Management | aamc-pcrs-comp-c0305 |
-| 72137 | Use information technology to access onl... | 15 | Information Management | aamc-pcrs-comp-c0309 |
-| 72138 | Identify clinical questions as they emer... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0306 |
-| 72138 | Identify clinical questions as they emer... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0202 |
-| 72138 | Identify clinical questions as they emer... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0204 |
-| 72140 | Employ strategies for seeking, incorpora... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0301 |
-| 72140 | Employ strategies for seeking, incorpora... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0307 |
-| 72141 | Critically reflect on one's own performa... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0307 |
-| 72141 | Critically reflect on one's own performa... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0301 |
-| 72142 | Apply evidence-based medicine to improve... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0202 |
-| 72142 | Apply evidence-based medicine to improve... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0204 |
-| 72142 | Apply evidence-based medicine to improve... | 16 | Evidence-Based Medicine | aamc-pcrs-comp-c0306 |
-| 72143 | Document professional and personal devel... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0301 |
-| 72143 | Document professional and personal devel... | 17 | Reflection and Self-Improvement | aamc-pcrs-comp-c0307 |
-| 72144 | Establish collaborative and constructive... | 18 | Doctor-Patient Relationship | aamc-pcrs-comp-c0107 |
-| 72145 | Communicate effectively with patients an... | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0401 |
-| 72145 | Communicate effectively with patients an... | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0107 |
-| 72145 | Communicate effectively with patients an... | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0406 |
-| 72149 | Communicate effectively with diverse pat... | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0406 |
-| 72149 | Communicate effectively with diverse pat... | 19 | Communication and Information Sharing with Patients and Families | aamc-pcrs-comp-c0401 |
-| 72150 | Present patient information efficiently ... | 20 | Communication with the Medical Team | aamc-pcrs-comp-c0402 |
-| 72150 | Present patient information efficiently ... | 20 | Communication with the Medical Team | aamc-pcrs-comp-c0405 |
-| 72152 | Communicate effectively and respectfully... | 20 | Communication with the Medical Team | aamc-pcrs-comp-c0405 |
-| 72153 | Form doctor-patient relationships demons... | 21 | Professional Relationships | aamc-pcrs-comp-c0505 |
-| 72153 | Form doctor-patient relationships demons... | 21 | Professional Relationships | aamc-pcrs-comp-c0501 |
-| 72154 | Demonstrate respect, compassion, account... | 21 | Professional Relationships | aamc-pcrs-comp-c0505 |
-| 72154 | Demonstrate respect, compassion, account... | 21 | Professional Relationships | aamc-pcrs-comp-c0501 |
-| 72155 | Be responsive to the needs of patients a... | 22 | Boundaries and Priorities | aamc-pcrs-comp-c0502 |
-| 72156 | Show accountability and reliability in i... | 23 | Work Habits, Appearance, and Etiquette | aamc-pcrs-comp-c0504 |
-| 72157 | Practice ethically and with integrity, i... | 24 | Ethical Principles | aamc-pcrs-comp-c0506 |
-| 72158 | Adhere to institutional and professional... | 25 | Institutional, Regulatory, and Professional Society Standards | aamc-pcrs-comp-c0506 |
-| 72159 | Participate effectively as a member of t... | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0603 |
-| 72159 | Participate effectively as a member of t... | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0403 |
-| 72160 | Understand basic principles of healthcar... | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0603 |
-| 72160 | Understand basic principles of healthcar... | 26 | Healthcare Delivery Systems | aamc-pcrs-comp-c0403 |
-| 72161 | Diagnose and explain clinical problems... | 13 | Problem-Solving and Diagnosis | aamc-pcrs-comp-c0203 |
-| 72162 | Select and apply basic preventive, curat... | 51 | Treatment | aamc-pcrs-comp-c0203 |
-| 72163 | Contribute to the development, applicati... | 52 | Inquiry and Discovery | aamc-pcrs-comp-c0206 |
-| 72164 | Use a systems approach to identify healt... | 50 | Systems Improvement | aamc-pcrs-comp-c0605 |
+| Competency ID | Competency Description | Objective ID | Program Objective | PCRS ID | PCRS Description |
+|2|Medical Knowledge|126568|MK1 (graduation). For the UCSF 49, establish and maintain knowledge necessary for the p...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+|108|Interprofessional Collaboration|126569|IPC2 (graduation). Communicate with other health professionals in a responsive and resp...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
+|108|Interprofessional Collaboration|126570|IPC3 (graduation). Work with other health professionals to establish and maintain a cli...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
+|6|Systems-Based Practice|126571|SBP1 (graduation). Collaborate to coordinate patient care within and across healthcare ...|aamc-pcrs-comp-c0699|Other systems-based practice|
+|6|Systems-Based Practice|126572|SBP2 (graduation). Participate in a systematic approach to promote patient safety.</p>...|aamc-pcrs-comp-c0699|Other systems-based practice|
+|6|Systems-Based Practice|126573|SBP3 (graduation). Participate in continuous improvement in a clinical setting, utilizi...|aamc-pcrs-comp-c0699|Other systems-based practice|
+|5|Professionalism|126574|Pro1 (graduation). Form relationships with patients, families, and colleagues that demo...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126575|Pro2 (graduation). Demonstrate respect, compassion, honesty, and integrity when interac...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126576|Pro3 (graduation). Balance the needs of patients and healthcare team with one\|s own nee...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126577|Pro4 (graduation). Recognize the need for additional help or supervision and seek it ac...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126578|Pro5 (graduation). Demonstrate accountability and reliability, including initiative, re...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126579|Pro6 (graduation). Practice with a commitment to ethical principles, social justice, an...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126580|Pro7 (graduation). Adhere to institutional, regulatory, and professional standards and ...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126581|Pro8 (graduation). Demonstrate healthy coping mechanisms to respond to stress, includin...|aamc-pcrs-comp-c0599|Other professionalism|
+|5|Professionalism|126582|Pro9 (graduation). Demonstrate ongoing commitment to one\|s own professional identity fo...|aamc-pcrs-comp-c0599|Other professionalism|
+|2|Medical Knowledge|126583|MK2 (graduation). Through an inquiry-oriented and analytic approach to learning and pat...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+|2|Medical Knowledge|126584|MK3 (graduation). For the UCSF 49, select, justify, and interpret diagnostic tests and ...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+|2|Medical Knowledge|126585|MK4 (graduation). For the UCSF 49, diagnose and explain clinical problems.</p>...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+|2|Medical Knowledge|126586|MK5 (graduation). Use electronic decision support tools to inform clinical reasoning an...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+|3|Practice-Based Learning & Improvement|126587|PBLI1 (graduation). Locate, appraise, and apply evidence from scientific studies relate...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
+|3|Practice-Based Learning & Improvement|126588|PBLI2 (graduation). Critically reflect on one\|s own performance to identify strengths a...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
+|3|Practice-Based Learning & Improvement|126589|PBLI3 (graduation). Employ strategies for seeking, receiving, acting upon, and deliveri...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
+|4|Interpersonal & Communication Skills|126590|ICS1 (graduation). Communicate effectively in interpersonal and electronic communicatio...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
+|4|Interpersonal & Communication Skills|126591|ICS2 (graduation). Demonstrate sensitivity, honesty, and compassion in difficult conver...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
+|4|Interpersonal & Communication Skills|126592|ICS3 (graduation). Share and elicit information and negotiate management plans using sh...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
+|4|Interpersonal & Communication Skills|126593|ICS4 (graduation). Anticipate, interpret, and respond to one\|s own and others\| emotions...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
+|1|Patient Care|144137|PC1 (graduation). Gather complete and focused histories from patients, families, and el...|aamc-pcrs-comp-c0199|Other patient care|
+|1|Patient Care|144235|PC2 (graduation). Conduct complete and focused physical exams, using technology enhance...|aamc-pcrs-comp-c0199|Other patient care|
 
 1. Compare the mapped values in this query to the PCRS values you mapped in your spreadsheet, making note of the competency_id value listed for each;
 1. Update any variances in the `competency_x_aamc_pcrs` table to match the results of your actual mapping.
