@@ -138,7 +138,9 @@ ORDER BY o.objective_id, c.competency_id
 
 
 | Competency ID | Competency Description | Objective ID | Program Objective | PCRS ID | PCRS Description |
-|2|Medical Knowledge|126568|MK1 (graduation). For the UCSF 49, establish and maintain knowledge necessary for the p...|aamc-pcrs-comp-c0299|Other knowledge for practice|
+| ------------- | ---------------------- | ------------ | ----------------- | ------- | ---------------- |
+| 2 | Medical Knowledge | 126568 |MK1 (graduation). For the UCSF 49, establish and maintain knowledge necessary for the p... | aamc-pcrs-comp-c0299 |Other knowledge for practice |
+
 |108|Interprofessional Collaboration|126569|IPC2 (graduation). Communicate with other health professionals in a responsive and resp...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
 |108|Interprofessional Collaboration|126570|IPC3 (graduation). Work with other health professionals to establish and maintain a cli...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
 |6|Systems-Based Practice|126571|SBP1 (graduation). Collaborate to coordinate patient care within and across healthcare ...|aamc-pcrs-comp-c0699|Other systems-based practice|
