@@ -140,34 +140,34 @@ ORDER BY o.objective_id, c.competency_id
 | Competency ID | Competency Description | Objective ID | Program Objective | PCRS ID | PCRS Description |
 | ------------- | ---------------------- | ------------ | ----------------- | ------- | ---------------- |
 | 2 | Medical Knowledge | 126568 |MK1 (graduation). For the UCSF 49, establish and maintain knowledge necessary for the p... | aamc-pcrs-comp-c0299 |Other knowledge for practice |
+| 108 | Interprofessional Collaboration | 126569 | IPC2 (graduation). Communicate with other health professionals in a responsive and resp... | aamc-pcrs-comp-c0799 | Other interprofessional collaboration | 
+| 108 | Interprofessional Collaboration | 126570 | IPC3 (graduation). Work with other health professionals to establish and maintain a cli... | aamc-pcrs-comp-c0799 | Other interprofessional collaboration | 
+| 6 | Systems-Based Practice | 126571 | SBP1 (graduation). Collaborate to coordinate patient care within and across healthcare ... | aamc-pcrs-comp-c0699 | Other systems-based practice | 
+| 6 | Systems-Based Practice | 126572 | SBP2 (graduation). Participate in a systematic approach to promote patient safety.... | aamc-pcrs-comp-c0699 | Other systems-based practice | 
+| 6 | Systems-Based Practice | 126573 | SBP3 (graduation). Participate in continuous improvement in a clinical setting, utilizi... | aamc-pcrs-comp-c0699 | Other systems-based practice | 
+| 5 | Professionalism | 126574 | Pro1 (graduation). Form relationships with patients, families, and colleagues that demo... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126575 | Pro2 (graduation). Demonstrate respect, compassion, honesty, and integrity when interac... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126576 | Pro3 (graduation). Balance the needs of patients and healthcare team with one's own nee... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126577 | Pro4 (graduation). Recognize the need for additional help or supervision and seek it ac... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126578 | Pro5 (graduation). Demonstrate accountability and reliability, including initiative, re... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126579 | Pro6 (graduation). Practice with a commitment to ethical principles, social justice, an... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126580 | Pro7 (graduation). Adhere to institutional, regulatory, and professional standards and ... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126581 | Pro8 (graduation). Demonstrate healthy coping mechanisms to respond to stress, includin... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 5 | Professionalism | 126582 | Pro9 (graduation). Demonstrate ongoing commitment to one's own professional identity fo... | aamc-pcrs-comp-c0599 | Other professionalism | 
+| 2 | Medical Knowledge | 126583 | MK2 (graduation). Through an inquiry-oriented and analytic approach to learning and pat... | aamc-pcrs-comp-c0299 | Other knowledge for practice | 
+| 2 | Medical Knowledge | 126584 | MK3 (graduation). For the UCSF 49, select, justify, and interpret diagnostic tests and ... | aamc-pcrs-comp-c0299 | Other knowledge for practice | 
+| 2 | Medical Knowledge | 126585 | MK4 (graduation). For the UCSF 49, diagnose and explain clinical problems.... | aamc-pcrs-comp-c0299 | Other knowledge for practice | 
+| 2 | Medical Knowledge | 126586 | MK5 (graduation). Use electronic decision support tools to inform clinical reasoning an... | aamc-pcrs-comp-c0299 | Other knowledge for practice | 
+| 3 | Practice-Based Learning & Improvement | 126587 | PBLI1 (graduation). Locate, appraise, and apply evidence from scientific studies relate... | aamc-pcrs-comp-c0399 | Other practice-based learning and improvement | 
+| 3 | Practice-Based Learning & Improvement | 126588 | PBLI2 (graduation). Critically reflect on one's own performance to identify strengths a... | aamc-pcrs-comp-c0399 | Other practice-based learning and improvement | 
+| 3 | Practice-Based Learning & Improvement | 126589 | PBLI3 (graduation). Employ strategies for seeking, receiving, acting upon, and deliveri... | aamc-pcrs-comp-c0399 | Other practice-based learning and improvement | 
+| 4 | Interpersonal & Communication Skills | 126590 | ICS1 (graduation). Communicate effectively in interpersonal and electronic communicatio... | aamc-pcrs-comp-c0499 | Other interpersonal and communication skills | 
+| 4 | Interpersonal & Communication Skills | 126591 | ICS2 (graduation). Demonstrate sensitivity, honesty, and compassion in difficult conver... | aamc-pcrs-comp-c0499 | Other interpersonal and communication skills | 
+| 4 | Interpersonal & Communication Skills | 126592 | ICS3 (graduation). Share and elicit information and negotiate management plans using sh... | aamc-pcrs-comp-c0499 | Other interpersonal and communication skills | 
+| 4 | Interpersonal & Communication Skills | 126593 | ICS4 (graduation). Anticipate, interpret, and respond to one's own and others\ |  emotions... | aamc-pcrs-comp-c0499 | Other interpersonal and communication skills | 
+| 1 | Patient Care | 144137 | PC1 (graduation). Gather complete and focused histories from patients, families, and el... | aamc-pcrs-comp-c0199 | Other patient care | 
+| 1 | Patient Care | 144235 | PC2 (graduation). Conduct complete and focused physical exams, using technology enhance... | aamc-pcrs-comp-c0199 | Other patient care | 
 
-|108|Interprofessional Collaboration|126569|IPC2 (graduation). Communicate with other health professionals in a responsive and resp...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
-|108|Interprofessional Collaboration|126570|IPC3 (graduation). Work with other health professionals to establish and maintain a cli...|aamc-pcrs-comp-c0799|Other interprofessional collaboration|
-|6|Systems-Based Practice|126571|SBP1 (graduation). Collaborate to coordinate patient care within and across healthcare ...|aamc-pcrs-comp-c0699|Other systems-based practice|
-|6|Systems-Based Practice|126572|SBP2 (graduation). Participate in a systematic approach to promote patient safety.</p>...|aamc-pcrs-comp-c0699|Other systems-based practice|
-|6|Systems-Based Practice|126573|SBP3 (graduation). Participate in continuous improvement in a clinical setting, utilizi...|aamc-pcrs-comp-c0699|Other systems-based practice|
-|5|Professionalism|126574|Pro1 (graduation). Form relationships with patients, families, and colleagues that demo...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126575|Pro2 (graduation). Demonstrate respect, compassion, honesty, and integrity when interac...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126576|Pro3 (graduation). Balance the needs of patients and healthcare team with one\|s own nee...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126577|Pro4 (graduation). Recognize the need for additional help or supervision and seek it ac...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126578|Pro5 (graduation). Demonstrate accountability and reliability, including initiative, re...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126579|Pro6 (graduation). Practice with a commitment to ethical principles, social justice, an...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126580|Pro7 (graduation). Adhere to institutional, regulatory, and professional standards and ...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126581|Pro8 (graduation). Demonstrate healthy coping mechanisms to respond to stress, includin...|aamc-pcrs-comp-c0599|Other professionalism|
-|5|Professionalism|126582|Pro9 (graduation). Demonstrate ongoing commitment to one\|s own professional identity fo...|aamc-pcrs-comp-c0599|Other professionalism|
-|2|Medical Knowledge|126583|MK2 (graduation). Through an inquiry-oriented and analytic approach to learning and pat...|aamc-pcrs-comp-c0299|Other knowledge for practice|
-|2|Medical Knowledge|126584|MK3 (graduation). For the UCSF 49, select, justify, and interpret diagnostic tests and ...|aamc-pcrs-comp-c0299|Other knowledge for practice|
-|2|Medical Knowledge|126585|MK4 (graduation). For the UCSF 49, diagnose and explain clinical problems.</p>...|aamc-pcrs-comp-c0299|Other knowledge for practice|
-|2|Medical Knowledge|126586|MK5 (graduation). Use electronic decision support tools to inform clinical reasoning an...|aamc-pcrs-comp-c0299|Other knowledge for practice|
-|3|Practice-Based Learning & Improvement|126587|PBLI1 (graduation). Locate, appraise, and apply evidence from scientific studies relate...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
-|3|Practice-Based Learning & Improvement|126588|PBLI2 (graduation). Critically reflect on one\|s own performance to identify strengths a...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
-|3|Practice-Based Learning & Improvement|126589|PBLI3 (graduation). Employ strategies for seeking, receiving, acting upon, and deliveri...|aamc-pcrs-comp-c0399|Other practice-based learning and improvement|
-|4|Interpersonal & Communication Skills|126590|ICS1 (graduation). Communicate effectively in interpersonal and electronic communicatio...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
-|4|Interpersonal & Communication Skills|126591|ICS2 (graduation). Demonstrate sensitivity, honesty, and compassion in difficult conver...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
-|4|Interpersonal & Communication Skills|126592|ICS3 (graduation). Share and elicit information and negotiate management plans using sh...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
-|4|Interpersonal & Communication Skills|126593|ICS4 (graduation). Anticipate, interpret, and respond to one\|s own and others\| emotions...|aamc-pcrs-comp-c0499|Other interpersonal and communication skills|
-|1|Patient Care|144137|PC1 (graduation). Gather complete and focused histories from patients, families, and el...|aamc-pcrs-comp-c0199|Other patient care|
-|1|Patient Care|144235|PC2 (graduation). Conduct complete and focused physical exams, using technology enhance...|aamc-pcrs-comp-c0199|Other patient care|
 
 1. Compare the mapped values in this query to the PCRS values you mapped in your spreadsheet, making note of the competency_id value listed for each;
 1. Update any variances in the `competency_x_aamc_pcrs` table to match the results of your actual mapping.
