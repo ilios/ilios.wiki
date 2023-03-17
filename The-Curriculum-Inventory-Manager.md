@@ -1,23 +1,22 @@
-*__(N.B.: The instructions below are for Ilios 2. While the setup is essentially the same in Ilios 3, we do now allow for some minor variations in the competency map that were less feasible in Ilios 2. For more information, please contact us at [support@iliosproject.org](mailto:support@iliosproject.org))__*
+*__(N.B.: THE AAMC CURRICULUM INVENTORY UPLOAD WAS DISCONTINUED IN 2022. WHILE THE TOOLS FOR CREATING THE LOCAL REPORT ARE STILL AVAILABLE IN ILIOS, THE RELATIONSHIP WITH INFORMATION FROM THE AAMC HAS CLOSED. For more information, please contact us at [support@iliosproject.org](mailto:support@iliosproject.org))__*
 
 ### Basics
 
-The Curriculum Inventory Manager is a new tool available with Ilios release version 2.3. It is designed to allow Ilios users to craft standards-compliant xml output reports for the AAMC’s new Curriculum Inventory, as well as to provide a platform for modeling new frameworks for the curricula held in Ilios.
+The Curriculum Inventory Manager is a tool designed to allow Ilios users to craft standards-compliant xml output reports for the AAMC [2012 - 2022] Curriculum Inventory Upload, as well as to provide a platform for modeling new frameworks for the curricula held in Ilios.
 Access to the CI Manager is restricted to Course Directors and those users given “developer” role privileges.
 
-In this first iteration, the tools allow for the basic construction of curriculum blocks (“sequence blocks”) and their appropriate population with course and other data. Usage follows the model found in program, course, and group management.
+The tools allow for the basic construction of curriculum blocks (“sequence blocks”) and their appropriate population with course and other data. Usage follows the model found in program, course, and group management.
  
-It is important to note that all fields in the UI forms are mandatory; there are no fields presented to the user which are not explicitly called for by the specification and standard. For further details on the various attributes available to the CI, please see the detailed information and examples provided by the AAMC at https://www.aamc.org/initiatives/cir/, as well as the Medbquitous standards information at  http://bit.ly/1dPMh8e, or contact the AAMC for additional information.
+It is important to note that all fields in the UI forms are mandatory; there are no fields presented to the user which are not explicitly called for by the specification and standard. For further details on the various attributes available, please see the detailed information and examples provided by the Medbquitous standards information at  http://bit.ly/1dPMh8e.
 
 Reports may be created, edited and/or deleted up until they are “finalized”. Selecting the finalize button saves the report to the database as part of the historical record.
  
 Only one report for each year of each program may be in place at any time; this includes finalized reports.
 
-The export created by the report is compliant with the Medbiquitous standards and the AAMC inventory business rules. Once generated it may be delivered directly to the AAMC for input into the CI and MedAPS system. 
+The export created by the report is compliant with the Medbiquitous standards.
  
 When building the report, each “block” of the curriculum, regardless of whether it is a track, a set of courses, or a single course, is created as a “sequence block”. Sequence blocks may be nested at any level, so you can put blocks within blocks (within blocks), and so on, as shown below. 
 
- 
 Any number of levels may be nested; it is important to note that the highest level block must be created first, as this iteration does not allow for the moving or shifting of blocks from one container to another or one level to another.
 
 It is strongly recommended that the structure of your report is well defined prior to creating it in Ilios; this will facilitate the process of modeling your high level tracks, blocks, and nested sequences.
@@ -50,7 +49,7 @@ Please note that the information for the table `curriculum_inventory_institution
 
 ### Mapping the PCRS
 
-The PCRS (Physicians Competency Reference Set) is used by the AAMC Curriculum Inventory portal to aggregate the top-level competency maps of all participating institutions. In the context of Ilios, the PCRS replaces (for aggregation purposes) the local program objectives and competency subdomains with those correlated in the PCRS, via a mapping table in the database. Top level competency domains are inferred in the CI portal from PCRS using the top level PCRS categories.
+The PCRS (Physicians Competency Reference Set) was used by the AAMC Curriculum Inventory portal to aggregate the top-level competency maps of all participating institutions. In the context of Ilios, the PCRS replaces (for aggregation purposes) the local program objectives and competency subdomains with those correlated in the PCRS, via a mapping table in the database. Top level competency domains are inferred in the CI portal from PCRS using the top level PCRS categories.
 Ilios provides a default mapping of local competency information to PCRS. The data script which populates all the default data is available here:
 
     database/install/data_population/curriculum_inventory.sql
