@@ -36,9 +36,9 @@ Beginning with version 3.31.0, schools have the ability to customize headers, co
 
 ### **_Q: Does Ilios have a size limit on Learning Materials?_**
 
-**_A:_ in 2.4? Yes! in 3.0? Not Really!**
+**_A:_ Not Really!**
 
-Ilios 2.4 enforces a hard file-upload-size-limit for learning materials of 105MB. In Ilios 3, the size limit will be controlled by your server PHP settings noted below. We still recommend **not** uploading files of a size greater than ~50MB.
+Historically, Ilios 2.4 enforced a hard file-upload-size-limit for learning materials of 105MB. In all current versions of Ilios, the size limit will be controlled by your server PHP settings noted below. We still recommend **not** uploading files of a size greater than ~50MB.
 
 For lectures and other similar media, where the likely method of delivery is streaming/viewing from the server, rather than downloading, they should be stored elsewhere, and the link to it should be the resource saved in Ilios.
 
@@ -92,10 +92,6 @@ The reason for this is that programs and their associated objectives cohorts and
 
 While we have plans to create a more automated and streamlined workflow and method for capturing, cloning, and re-associating this higher level data, we don't yet have the resources to throw at the development of the feature set. If anyone in the community is wanting to take a stab at it, we'd love to hear from you. Until we can tackle this, rollover only rolls over courses and what they contain, and not their external relationships to groups, cohorts, and programs.
 
-REFERENCES:
-
-[Ilios User Guide](https://www.dropbox.com/sh/3cfxfzdspzf10wp/KbaFS5LKkM), release version 2.2, p. 38.
-
 ----
 
 ### **_Q: Can I copy a single Session from one course to another?_**
@@ -127,7 +123,7 @@ _see_ [Troubleshooting: Dealing with Character Encoding Issues] (https://github.
 
 ----
 
-### **_Q: Is the Ilios database available in db platforms other than MySQL?_**
+### **_Q: Is the Ilios database available in db platforms other than MySQL or MariaDB?_**
  
 **_A:_ No.**
 
@@ -163,9 +159,9 @@ It is available [here](https://github.com/ilios/ilios/wiki/Database---What's-The
  
 **_A:_ Safe? yes. Smart? Not so much.** 
 
-As with any active data system, we strongly encourage the use with Ilios 2.4 of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
+As with any active data system, we strongly encourage the use of a separate slave or clone database for large reports, or the use of a Business Intelligence warehousing system such as Cognos, Pentaho, or similar products. This is because deep analytics can be very resource intensive for a system, and there is no way to balance that with the potential high level needs of a large user population. Our philosophy is that the users needs come first in resourcing --- and that means that reporting is best when done in a separate environment, a "walled garden" if you will.
 
-With Ilios 3.0, as noted elsewhere, we discourage direct reporting from the database, and strongly encourage all users to leverage the API for their reporting needs.
+With Ilios, as noted elsewhere, we strongly encourage all users to leverage the API for their reporting needs.
  
 ----
  
@@ -174,15 +170,11 @@ With Ilios 3.0, as noted elsewhere, we discourage direct reporting from the data
 **_A:_** Cohorts are designated groups of learners who begin enter a program together, and so share the same basic matriculation date and demands regarding progress and graduation. You can think of an Ilios cohort as synonymous with a “graduating class of year _XXXX_”.
 Cohorts are created automatically each time a new year is added to a program. Program years can be added retroactively up to seven years prior to the current year, and seven years forward. 
 
-REFERENCES:
-
-[Ilios User Guide](https://www.dropbox.com/sh/3cfxfzdspzf10wp/KbaFS5LKkM), release version 2.2, pp.12-13.
-
 ----
  
 ### **_Q: What is an “Academic Year” in Ilios?_**
 
-**_A:_** An academic year defines two things in ilios. First, _Academic Year_ is synonymous with “Program Year” – a given calendar year during which an academic program is active, and associated with an incoming cohort of students, who in turn will be held to the requirements, objectives, and competencies defined for that specific year. 
+**_A:_** An academic year defines two things in Ilios. First, _Academic Year_ is synonymous with “Program Year” – a given calendar year during which an academic program is active, and associated with an incoming cohort of students, who in turn will be held to the requirements, objectives, and competencies defined for that specific year. 
 
 Second, _Academic Year_ also defines the calendar time between two specific dates which correspond to a single annual cycle in the curriculum (eg, an LCME “year”). In the current version of Ilios this value is a “baked in” configuration, with the academic year beginning July 1 and ending June 30 of the following calendar year. In future releases, we expect the academic year to be configurable by each school. As more and more curricula develop models independent of the concept of “year” (focusing more on phase and level), we will still need to track and associate these phases to a given annual cycle (or “academic year”) in order to appropriately report out to accrediting groups, as well as to identify associations with students in regard to registration, matriculation, time to graduation, etc. We will continue to refine the Ilios model to stay ahead of this progress in the community, and to provide additional tools and methods to address the ever-changing innovations being introduced to health professions curricula.
 
@@ -203,7 +195,7 @@ Please note that attributes of Session Type other than color can only be modifie
 **_A:_ No.**
 
 Ilios by design does not allow the retroactive creation of new curriculum via the UI. If you think about it, you'll see why this could be a very problematic issue in terms of audit and accountability. The only time that it really is valid to be doing this is in an initial implementation, in order to input material as a baseline. You may create courses for the current academic year and future academic years, but not for previous academic years.
-While there is no way to override this from the UI of Ilios, in 2.4 you can still get this information in with a little coordination during implementation.  Courses may be created and assigned into the current academic year, during initial data load for an implementation, and once created (but not yet populated), a database update can be run to shift them to the desired year. You must have already created the corresponding program years for these courses (program years can be created retroactively), and once you have reconciled this information, your Ilios instance will have a history of prior-year courses, which can be edited to meet your needs. In Ilios 3.0 you may post a retroacctive course via the API.
+While there is no way to override this from the UI of Ilios, you can still get this information in with a little coordination during implementation.  Courses may be created and assigned into the current academic year, during initial data load for an implementation, and once created (but not yet populated), a database update can be run to shift them to the desired year. You must have already created the corresponding program years for these courses (program years can be created retroactively), and once you have reconciled this information, your Ilios instance will have a history of prior-year courses, which can be edited to meet your needs. In Ilios 3.0 you may post a retroacctive course via the API.
 
 This should not be a regular action after implementation, as it will negatively impact the ability to accurately report out for accreditation and related auditable matters.
  
@@ -221,10 +213,7 @@ Mobile sync has been one of the most sought after features by our student users;
 
 **_A:_ Yes!**
 
-Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. If you are NOT participating in the AAMC curriculum inventory project, then you may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`. In 2.4.x, Colors for new sessions may be assigned by following the instructions in the FAQ on custom css styles here: [https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar](https://github.com/ilios/ilios/wiki/FAQS#q-how-do-i-change-the-color-of-a-session-type-in-the-calendar). In 3.32.0 and above, colors are managed directly in the UI.
-
-If you ARE participating in the AAMC curriculum inventory project, be aware that the default recommended instructional and assessment methods listed are the only values that will be accepted into the national upload at this time. Any non-standard entries will require a mapping to cross-reference them to those standards. So you can still add any other session types you wish into Ilios; but if you want them to be included in your curriculum inventory export, you will need to map them to one of the existing values already in the system.
-Similarly, while Ilios allows for the use of any competency framework model of up to two tiers of hierarchy, for purposes of the AAMC curriculum inventory your local competency framework must map to the values provided in the AAMC aggregate data. Ilios provides a table for managing and maintaining this mapping.
+Ilios by default provides the complete recommended list of instructional and assessment types developed by Medbiquitous and the AAMC. You may add or modify these values as you wish. Session types are school-specific, and are maintained in the data table `session_type`.
 
 REFERENCES
 
@@ -244,16 +233,10 @@ Whether as part of the curriculum structure, or within learning materials, it is
 
 **_A:_ Frequently!** 
 
-Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. Ilios is currently (2017) updated on a rolling weekly schedule; with our new frontend CDN deployment for Ilios 3.0, new UI enhancements are deployed on a weekly basis without the need for code downloads. With the core code, new releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 2-4 weeks (sometimes a little sooner, sometimes a little later). The API will have major versions released on a rolling 18 month cycle.
+Ilios development follows a continuous quality improvement cycle, which means that we provide enhancements and improvements on an ongoing basis. Ilios is currently updated on a rolling weekly schedule; new UI enhancements are deployed via CDN on a weekly basis without the need for code downloads. With the core code, new releases are available from the code download site ([https://www.github.com/ilios/ilios/releases](https://www.github.com/ilios/ilios/releases)) approximately every 2-4 weeks (sometimes a little sooner, sometimes a little later). The API provides major versions releases on a rolling 18 month cycle.
 
 If you want to be alerted to new releases, you can subscribe to our Public Release Notification mailing list here:  
  [https://iliosproject.org/subscribe/](http://ilios.github.io/subscribe/)
-
-----
-
-### **_Q: How do I use Ilios to upload to the AAMC Curriculum Inventory?_**
-
-**_A:_** Ilios provides all the tools you need to craft a high level model and report of your curriculum for export to the AAMC. Instructions are found in the latest [User Guide pp.47-50](https://www.dropbox.com/work/The%20Ilios%20Project/User%20Guides) (v2.4.5 and above), and [here on the wiki](https://github.com/ilios/ilios/wiki/The-Curriculum-Inventory-Manager), covering report building, mapping to the PCRS, and all other areas.
 
 ----
 
